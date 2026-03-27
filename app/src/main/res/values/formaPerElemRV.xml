@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<resources>
+
+    <!-- Stile con angoli leggermente arrotondati -->
+    <style name="BordiArrontondatiLieve">
+        <item name="cornerSize">4dp</item>
+    </style>
+
+
+    <!-- Stile con angoli moderatamente arrotondati -->
+    <style name="BordiArrontaondatiMedio">
+        <item name="cornerSize">8dp</item>
+    </style>
+
+    <!-- Stile con angoli molto arrotondati -->
+    <style name="BordiArrotondatiMolto">
+        <item name="cornerSize">16dp</item>
+    </style>
+
+</resources>

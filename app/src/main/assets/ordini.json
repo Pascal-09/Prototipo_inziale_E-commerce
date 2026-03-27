@@ -1,0 +1,81 @@
+{
+  "ordini": [
+
+    {
+      "idOrdine": "124664824",
+      "idAcquirente": "12345",
+      "dataOrdine": "2024-05-29",
+      "indirizzoOrdine": "Via Roma 1, 00100 Roma, Italia",
+      "dataConsegna": "12/23/2099",
+      "dataAcquisto": "2024-05-28",
+      "corriereOrdine": "DHL",
+      "quantitaOggetti": 2,
+      "oggettoOrdinato": {
+        "idProdotto": "028",
+        "imgUrl": "https://vignette.wikia.nocookie.net/dbaf/images/5/5b/DBAF_Vol2.PNG/revision/latest?cb=20120118013244",
+        "nomeProdotto": "Dragonball AF Vol.2 (Toyble)",
+        "prezzo": 19.99,
+        "descrizioneProdotto": "Nel Volume 2 di Dragon Ball AF, l'azione raggiunge livelli epici mentre Goku e i suoi amici affrontano sfide sempre più impegnative. Questo volume presenta una serie di nuovi personaggi, tra cui potenti alleati e formidabili nemici, ciascuno con un ruolo cruciale nella battaglia per il destino dell'universo. I lettori saranno trascinati in una serie di scontri mozzafiato, con combattimenti che mettono alla prova le abilità e la determinazione dei nostri eroi. Inoltre, il Volume 2 svela nuovi dettagli sul passato di Goku e sulle origini dei suoi avversari, portando a rivelazioni scioccanti e sconvolgenti che cambieranno il corso della storia. Con una trama avvincente e momenti emozionanti, il Volume 2 di Dragon Ball AF promette di tenere i lettori sul bordo del loro sedile mentre si immergono in un'avventura indimenticabile nel mondo di Dragon Ball.",
+        "categoriaProdotto": "Svago",
+        "sottocategoriaProdotto": "Fumetti",
+        "venditoreProdotto": "ComicWorld",
+        "numeroRecensioni": 35,
+        "isPreferito": false,
+        "valutazioneStelle": 4.5
+      },
+      "statusSpedizione": "In spedizione"
+    },
+
+
+
+    {
+      "idOrdine": "124664824",
+      "idAcquirente": "67890",
+      "dataOrdine": "2024-05-27",
+      "indirizzoOrdine": "Via Milano 22, 20100 Milano, Italia",
+      "dataAcquisto": "2024-05-26",
+      "dataConsegna": "12/23/2099",
+      "corriereOrdine": "UPS",
+      "quantitaOggetti": 5,
+      "oggettoOrdinato": {
+        "idProdotto": "038",
+        "imgUrl": "https://www.bestbody.it/data/prod/img/energybar-35g--1.jpg",
+        "nomeProdotto": "EnergyBar fragola",
+        "prezzo": 9.49,
+        "descrizioneProdotto": "Energybar è un mix di carboidrati con riso soffiato e frutta vera. 30 g di carboidrati per barretta. Barretta specifica per il reintegro di energia rapida durante l'esercizio, con riso soffiato e purea di frutta.",
+        "categoriaProdotto": "Benessere",
+        "sottocategoriaProdotto": "Snack Energetici",
+        "venditoreProdotto": "FitFoods",
+        "numeroRecensioni": 75,
+        "isPreferito": true,
+        "valutazioneStelle": 4.2
+      },
+      "statusSpedizione": "Consegnato"
+    },
+
+    {
+      "idOrdine": "124664824",
+      "idAcquirente": "54321",
+      "dataOrdine": "2024-05-25",
+      "indirizzoOrdine": "Via Napoli 8, 80100 Napoli, Italia",
+      "dataAcquisto": "2024-05-24",
+      "dataConsegna": "12/23/2099",
+      "corriereOrdine": "FedEx",
+      "quantitaOggetti": 1,
+      "oggettoOrdinato": {
+        "idProdotto": "042",
+        "imgUrl": "https://images-na.ssl-images-amazon.com/images/I/71gSI1SocpL._AC_SL1500_.jpg",
+        "nomeProdotto": "Creme Molton Brown",
+        "prezzo": 9.99,
+        "descrizioneProdotto": "Queste creme rappresentano la massima espressione del metodo galenico grazie all’interpretazione originale del laboratorio svizzero Just. Unendo la tradizione dei preparati galenici a base di piante officinali con un processo produttivo all’avanguardia, ogni Crema Dermoattiva combina ingredienti emollienti e protettivi con un cuore di oli essenziali ed estratti vegetali pregiati, molto attivi e concentrati.",
+        "categoriaProdotto": "Benessere",
+        "sottocategoriaProdotto": "Cura del corpo",
+        "venditoreProdotto": "NatureCare",
+        "numeroRecensioni": 10,
+        "isPreferito": false,
+        "valutazioneStelle": 2.6
+      },
+      "statusSpedizione": "In attesa di spedizione"
+    }
+  ]
+}

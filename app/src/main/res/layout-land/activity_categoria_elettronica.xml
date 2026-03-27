@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Activities.CategoriaElettronica.CategoriaElettronica">
+
+    <!-- Nuova view per contenere lo sfondo della sezione elettronica -->
+    <ImageView
+        android:id="@+id/vista_elettronica"
+        android:layout_width="match_parent"
+        android:layout_height="180dp"
+        android:src="@drawable/icon_elettronica"
+        android:scaleType="centerCrop"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+
+    <!-- Titolo "Sezione elettronica" -->
+    <TextView
+        android:id="@+id/tv_Sezione_Elettronica"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="18dp"
+        android:layout_marginTop="36dp"
+        android:fontFamily="@font/montserrat"
+        android:text="Elettronica"
+        android:textColor="@color/white"
+        android:textSize="36sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+
+    <!-- Aggiunta barriera per separare la sezione superiore dalla lista di elementi della recyclerView-->
+    <androidx.constraintlayout.widget.Barrier
+        android:id="@+id/barrieraOrzElettronica"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:barrierDirection="bottom"
+        app:constraint_referenced_ids="vista_elettronica" />
+
+    <!-- Pulsante indietro -->
+
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
+        android:id="@+id/btn_indietro_elettronica"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="18dp"
+        android:backgroundTint="@color/white"
+        android:clickable="true"
+        android:src="@drawable/baseline_arrow_back_ios_new_24"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:ignore="SpeakableTextPresentCheck" />
+
+
+    <!-- Barra di ricerca per articoli elettronica -->
+
+    <include
+        android:id="@+id/barra_ricerca_elettronica"
+        layout="@layout/layout_custom_barra_di_ricerca"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_margin="8dp"
+        android:background="@drawable/bg_search_bar"
+        app:iconifiedByDefault="false"
+        app:layout_constraintBottom_toBottomOf="@+id/vista_elettronica"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tv_Sezione_Elettronica"/>
+
+    <!-- FrameLayout di riferimento che contiene la RecyclerView degli oggetti di tipo elettronica -->
+    <FrameLayout
+        android:id="@+id/frame_layout_RV_elettronica"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/barrieraOrzElettronica">
+
+        <!-- Recycler view per oggetti di elettronica all'interno del frame_layout -->
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/recyclerView_elettronica"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            tools:listitem="@layout/elem_rv_categoria" />
+    </FrameLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

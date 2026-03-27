@@ -1,0 +1,304 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    tools:context=".Fragments.SezioneProfilo.MioProfiloFragment">
+
+
+
+    <!-- View per lo sfondo della pagina -->
+    <View
+        android:id="@+id/viewTopMioProfilo"
+        android:layout_width="match_parent"
+        android:layout_height="280dp"
+        android:background="@drawable/icon_background_top_view_profilo_view"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/mioProfilo_lineaGuidaOrizzontale"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        app:layout_constraintGuide_percent=".35" />
+
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
+        android:id="@+id/mioProfiloTastoIndietro"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="12dp"
+        android:layout_marginTop="24dp"
+        android:clickable="true"
+        android:src="@drawable/baseline_arrow_back_ios_new_24"
+        app:tint="@color/app_theme"
+        app:backgroundTint="@color/white"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/tvMioProfilo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="92dp"
+        android:fontFamily="@font/montserrat"
+        android:text="Mio Profilo"
+        android:textColor="@color/white"
+        android:textSize="36dp"
+        android:textStyle="bold"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/mioProfiloDesc"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="12dp"
+        android:layout_marginBottom="40dp"
+        android:fontFamily="@font/montserrat"
+        android:text="Di seguito trovi le\ninformazioni del tuo profilo"
+        android:textColor="@color/white"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toTopOf="@+id/mioProfilo_lineaGuidaOrizzontale"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tvMioProfilo" />
+
+    <com.google.android.material.card.MaterialCardView
+        style="@style/custom_card_view_style"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/mioProfilo_lineaGuidaOrizzontale">
+
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:fillViewport="true">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <EditText
+                    android:id="@+id/mioProfilo_et_nomeCompleto"
+                    android:layout_width="match_parent"
+                    android:layout_height="60dp"
+                    android:layout_marginStart="16dp"
+                    android:layout_marginTop="32dp"
+                    android:layout_marginEnd="16dp"
+                    android:background="@drawable/edit_text_background"
+                    android:drawablePadding="8dp"
+                    android:drawableTint="@color/app_theme"
+                    android:ems="10"
+                    android:hint="Nome"
+                    android:inputType="none"
+                    android:padding="8dp"
+                    android:visibility="visible"
+                    android:textStyle="bold"/>
+
+                <Button
+                    android:id="@+id/btn_modificaNomeCompleto"
+                    android:layout_width="wrap_content"
+                    android:textStyle="bold"
+                    android:layout_marginStart="16dp"
+                    android:layout_marginTop="8dp"
+                    android:textSize="16sp"
+                    android:layout_height="wrap_content"
+                    android:backgroundTint="@color/levander"
+                    android:fontFamily="@font/montserrat"
+                    android:text="Modifica Nome"
+                    android:visibility="visible" />
+
+                <EditText
+                    android:id="@+id/mioProfilo_et_username"
+                    android:layout_width="match_parent"
+                    android:layout_height="60dp"
+                    android:textStyle="bold"
+                    android:layout_marginStart="16dp"
+                    android:layout_marginTop="16dp"
+                    android:layout_marginEnd="16dp"
+                    android:background="@drawable/edit_text_background"
+                    android:drawableLeft="@drawable/icon_full_name"
+                    android:drawablePadding="8dp"
+                    android:drawableTint="@color/app_theme"
+                    android:ems="10"
+                    android:hint="Username"
+                    android:inputType="none"
+                    android:visibility="visible"
+                    android:padding="8dp"/>
+
+                <Button
+                    android:id="@+id/btn_modificaUsername"
+                    android:layout_width="wrap_content"
+                    android:backgroundTint="@color/levander"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:layout_marginStart="16dp"
+                    android:layout_marginTop="8dp"
+                    android:fontFamily="@font/montserrat"
+                    android:layout_height="wrap_content"
+                    android:text="Modfica Username"
+                    android:visibility="visible" />
+
+                <EditText
+                    android:id="@+id/mioProfilo_et_email"
+                    android:layout_width="match_parent"
+                    android:layout_height="60dp"
+                    android:layout_marginStart="16dp"
+                    android:textStyle="bold"
+                    android:layout_marginTop="16dp"
+                    android:layout_marginEnd="16dp"
+                    android:visibility="visible"
+                    android:background="@drawable/edit_text_background"
+                    android:drawableLeft="@drawable/icon_mail"
+                    android:drawablePadding="8dp"
+                    android:drawableTint="@color/app_theme"
+                    android:ems="10"
+                    android:hint="Email"
+                    android:inputType="none"
+                    android:padding="8dp"/>
+
+                <Button
+                    android:id="@+id/btn_modificaEmail"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textSize="16sp"
+                    android:backgroundTint="@color/levander"
+                    android:fontFamily="@font/montserrat"
+                    android:textStyle="bold"
+                    android:text="Modfica Email"
+                    android:visibility="visible"
+                    android:layout_marginStart="16dp"
+                    android:layout_marginTop="8dp"/>
+
+                <EditText
+                    android:id="@+id/mioProfilo_et_telefono"
+                    android:layout_width="match_parent"
+                    android:layout_height="60dp"
+                    android:layout_marginStart="16dp"
+                    android:textStyle="bold"
+                    android:layout_marginTop="16dp"
+                    android:layout_marginEnd="16dp"
+                    android:visibility="visible"
+                    android:background="@drawable/edit_text_background"
+                    android:drawableLeft="@drawable/icon_phone"
+                    android:drawablePadding="8dp"
+                    android:drawableTint="@color/app_theme"
+                    android:ems="10"
+                    android:hint="Numero di telefono"
+                    android:inputType="none"
+                    android:padding="8dp"/>
+
+
+                <Button
+                    android:id="@+id/btn_modificaTelefono"
+                    android:layout_width="wrap_content"
+                    android:textStyle="bold"
+                    android:layout_height="wrap_content"
+                    android:backgroundTint="@color/levander"
+                    android:textSize="16sp"
+                    android:fontFamily="@font/montserrat"
+                    android:text="Modifica Telefono"
+                    android:layout_marginStart="16dp"
+                    android:layout_marginTop="8dp"
+                    android:visibility="visible"/>
+
+                <EditText
+                    android:id="@+id/mioProfilo_et_indirizzoDiSpedizione"
+                    android:layout_width="match_parent"
+                    android:layout_height="60dp"
+                    android:layout_marginStart="16dp"
+                    android:textStyle="bold"
+                    android:layout_marginTop="16dp"
+                    android:layout_marginEnd="16dp"
+                    android:visibility="visible"
+                    android:background="@drawable/edit_text_background"
+                    android:drawableLeft="@drawable/icon_indirizzo"
+                    android:drawablePadding="8dp"
+                    android:drawableTint="@color/app_theme"
+                    android:ems="10"
+                    android:hint="Indirizzo di spedizione"
+                    android:inputType="none"
+                    android:padding="8dp"/>
+
+                <Button
+                    android:id="@+id/btn_modificaIndirizzoDiSpedizione"
+                    android:layout_width="wrap_content"
+                    android:textStyle="bold"
+                    android:layout_height="wrap_content"
+                    android:backgroundTint="@color/levander"
+                    android:textSize="16sp"
+                    android:fontFamily="@font/montserrat"
+                    android:text="Modifica Indirizzo di spedizione"
+                    android:layout_marginStart="16dp"
+                    android:layout_marginTop="8dp"
+                    android:visibility="visible"/>
+
+                <!-- SEZIONE PER MODIFICARE LA PASSWORD-->
+                <LinearLayout
+                    android:id="@+id/mioProfilo_LinearLayoutPerModPsw"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    app:layout_constraintTop_toBottomOf="@+id/mioProfilo_et_telefono"
+                    android:layout_marginTop="16dp">
+
+                    <TextView
+                        android:id="@+id/tvMioProfiloModificaPassword"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/montserrat"
+                        android:textSize="16sp"
+                        android:textStyle="bold"
+                        android:text="Modifica qui la tua passsword"/>
+
+                    <EditText
+                        android:id="@+id/mio_profilo_et_modificaPassword"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="16dp"
+                        android:layout_marginStart="16dp"
+                        android:layout_marginEnd="16dp"
+                        android:background="@drawable/edit_text_background"
+                        android:hint="Inserisci nuova password"
+                        android:inputType="textPassword"
+                        android:minHeight="48dp"
+                        android:padding="10dp" />
+
+                    <EditText
+                        android:id="@+id/mio_profilo_et_confermaPassword"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="16dp"
+                        android:layout_marginStart="16dp"
+                        android:layout_marginEnd="16dp"
+                        android:background="@drawable/edit_text_background"
+                        android:hint="Conferma nuova password"
+                        android:inputType="textPassword"
+                        android:minHeight="48dp"
+                        android:padding="10dp" />
+                    <Button
+                        android:id="@+id/btnModificaPassword"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="16dp"
+                        android:textSize="16sp"
+                        android:layout_marginEnd="10dp"
+                        android:layout_gravity="right"
+                        android:fontFamily="@font/montserrat"
+                        android:backgroundTint="@color/levander"
+                        android:textStyle="bold"
+                        android:text="Modifica la password"/>
+                </LinearLayout>
+
+            </LinearLayout>
+        </ScrollView>
+    </com.google.android.material.card.MaterialCardView>
+</androidx.constraintlayout.widget.ConstraintLayout>

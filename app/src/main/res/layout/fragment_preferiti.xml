@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/scrollView2"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Fragments.SezionePreferiti.PreferitiFragment">
+
+    <!-- View per lo sfondo della pagina -->
+    <View
+        android:id="@+id/vistaSfondoPreferiti"
+        android:layout_width="wrap_content"
+        android:layout_height="200dp"
+        android:background="@drawable/icon_background_view_top_preferiti"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- Titolo "Preferiti" -->
+    <TextView
+        android:id="@+id/tv_Preferiti"
+        android:layout_width="0dp"
+        android:layout_height="48dp"
+        android:fontFamily="@font/montserrat"
+        android:layout_marginStart="10dp"
+        android:layout_marginTop="40dp"
+        android:text="Preferiti"
+        android:textColor="@color/white"
+        android:textSize="36sp"
+        android:textStyle="bold"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"/>
+
+    <!-- Descrizione del fragment Preferiti -->
+    <TextView
+        android:id="@+id/descr_Preferiti"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="10dp"
+        android:layout_marginTop="28dp"
+        android:fontFamily="@font/montserrat"
+        android:textStyle="bold"
+        android:text="Qui potrai visualizzare\ngli oggetti salvati"
+        android:textColor="@color/white"
+        android:textSize="20sp"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tv_Preferiti"/>
+
+
+
+    <!-- Aggiunta barriera per separare la sezione superiore dalla lista di preferiti recyclerView-->
+    <androidx.constraintlayout.widget.Barrier
+        android:id="@+id/barrieraOrzPreferiti"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:barrierDirection="bottom"
+        app:constraint_referenced_ids="descr_Preferiti,vistaSfondoPreferiti"/>
+
+    <!-- FrameLayout di riferimento che contiene la RecyclerView dei preferiti, sarebbe il Container View da specificare quando si vuole passare da uno dei fragment che si switchano attraverso la bottom navigation bar al Fragment dei preferiti, posizionato sotto la barriera -->
+    <FrameLayout
+        android:id="@+id/frame_layout_RV_Preferiti"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/barrieraOrzPreferiti">
+
+    <!-- recycler view all'interno del fragment -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/preferitiListRecyclerView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        tools:listitem="@layout/elem_rv_preferiti"/>
+    </FrameLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

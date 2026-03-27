@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".Activities.CategoriaBenessere.CategoriaBenessere">
+
+
+    <!-- Nuova view per contenere lo sfondo della sezione benessere-->
+
+    <ImageView
+        android:id="@+id/vista_benessere"
+        android:layout_width="match_parent"
+        android:layout_height="180dp"
+        android:src="@drawable/icon_benessere"
+        android:scaleType="centerCrop"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- Titolo "Sezione Benessere" -->
+    <TextView
+        android:id="@+id/tv_Sezione_Benessere"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="18dp"
+        android:layout_marginTop="36dp"
+        android:fontFamily="@font/montserrat"
+        android:text="Benessere"
+        android:textColor="@color/white"
+        android:textSize="36sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- Aggiunta barriera per separare la sezione superiore dalla lista di elementi della recyclerView-->
+
+    <androidx.constraintlayout.widget.Barrier
+        android:id="@+id/barrieraOrzBenessere"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:barrierDirection="bottom"
+        app:constraint_referenced_ids="vista_benessere" />
+
+    <!-- Pulsante indietro -->
+
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
+        android:id="@+id/btn_indietro_benessere"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="12dp"
+        android:layout_marginTop="24dp"
+        android:backgroundTint="@color/white"
+        android:clickable="true"
+        android:src="@drawable/baseline_arrow_back_ios_new_24"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:ignore="SpeakableTextPresentCheck" />
+
+
+    <!-- Includo la Barra di ricerca personalizata con lo spinner per filtrare le sottocategorie -->
+
+    <include
+        android:id="@+id/barra_ricerca_benessere"
+        layout="@layout/layout_custom_barra_di_ricerca"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_margin="8dp"
+        android:background="@drawable/bg_search_bar"
+        app:iconifiedByDefault="false"
+        app:layout_constraintBottom_toBottomOf="@+id/vista_benessere"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tv_Sezione_Benessere"/>
+
+
+    <!-- FrameLayout di riferimento che contiene la RecyclerView degli oggetti di tipo benessere -->
+    <FrameLayout
+        android:id="@+id/frame_layout_RV_benessere"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/barrieraOrzBenessere">
+
+        <!-- Recycler view per oggetti di arredamento all'interno del frame_layout -->
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/recyclerView_benessere"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            tools:listitem="@layout/elem_rv_categoria" />
+    </FrameLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

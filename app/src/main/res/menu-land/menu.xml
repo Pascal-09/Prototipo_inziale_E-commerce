@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:item="http://schemas.android.com/apk/res-auto">
+
+    <!--
+    Definisco gli item che popoleranno il menu a tendina o la bottomNavigationBar
+-->
+    <item
+        android:id="@+id/ic_homepage"
+        android:title="Home"
+        android:icon="@drawable/icon_home_bottom_navbar"/>
+
+    <item
+        android:id="@+id/ic_carrello"
+        android:title="Carrello"
+        android:icon="@drawable/icon_carrello_bottom_navbar"/>
+
+    <item
+        android:id="@+id/ic_preferiti"
+        android:title="Preferiti"
+        android:icon="@drawable/icon_preferiti_bottom_navbar"/>
+
+    <item
+        android:id="@+id/ic_profilo"
+        android:title="Profilo"
+        android:icon="@drawable/icon_profilo_bottom_navbar"/>
+</menu>

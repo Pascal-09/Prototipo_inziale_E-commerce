@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+
+<!--Posiziona il contenuto in alto e lo centra orizzontalmente. -->
+<!--Scala l'immagine uniformemente in modo che l'intera immagine sia visibile, mantenendo le proporzioni.
+  L'immagine verrà centrata all'interno del container, senza tagliare i bordi.-->
+
+
+<bitmap xmlns:android="http://schemas.android.com/apk/res/android"
+    android:src="@drawable/icon_background_top_login"
+    android:scaleType="fitCenter"
+    android:gravity="top|center_horizontal"
+    android:tileMode="disabled"/>

@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    tools:context=".Fragments.SezioneCarrello.SezionePagamenti.ConfiguraCartaFragment">
+
+
+
+    <!-- Nuova view per contenere lo sfondo della sezione configura carta -->
+    <View
+        android:id="@+id/vista_configuraCarta"
+        android:layout_width="wrap_content"
+        android:layout_height="300dp"
+        android:background="@drawable/icon_metodi_di_pagamento"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+
+    <!-- Titolo Sezione Configura Carta -->
+
+    <TextView
+        android:id="@+id/tv_Sezione_ConfiguraCarta"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:layout_marginEnd="16dp"
+        android:fontFamily="@font/montserrat"
+        android:text="Configura carta"
+        android:textColor="@color/white"
+        android:textSize="36sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toTopOf="@+id/configCarta_lineaGuidaOrizzontale"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.348"
+        app:layout_constraintStart_toEndOf="@+id/btnTornaAlCarrello"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.043" />
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/configCarta_lineaGuidaOrizzontale"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        app:layout_constraintGuide_percent=".35" />
+
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
+        android:id="@+id/btnTornaAlCarrello"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="12dp"
+        android:layout_marginTop="24dp"
+        android:clickable="true"
+        android:src="@drawable/baseline_arrow_back_ios_new_24"
+        app:tint="@color/app_theme"
+        app:backgroundTint="@color/white"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <com.google.android.material.card.MaterialCardView
+        android:id="@+id/materialCardView2"
+        style="@style/custom_card_view_style"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/configCarta_lineaGuidaOrizzontale">
+
+
+        <!-- Utilizziamo un LinearLayout per organizzare gli EditText e il Button in una colonna -->
+
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:fillViewport="true">
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <EditText
+                    android:id="@+id/et_nomeIntestatario"
+                    android:layout_width="match_parent"
+                    android:layout_height="60dp"
+                    android:layout_marginBottom="16dp"
+                    android:background="@drawable/edit_text_background"
+                    android:drawablePadding="8dp"
+                    android:drawableTint="@color/app_theme"
+                    android:ems="10"
+                    android:hint="Nome intestatario"
+                    android:inputType="text"
+                    android:padding="8dp" />
+
+                <EditText
+                    android:id="@+id/et_numeroCarta"
+                    android:layout_width="match_parent"
+                    android:layout_height="60dp"
+                    android:layout_marginBottom="16dp"
+                    android:background="@drawable/edit_text_background"
+                    android:drawableLeft="@drawable/icon_carta_debito"
+                    android:drawablePadding="8dp"
+                    android:drawableTint="@color/app_theme"
+                    android:ems="10"
+                    android:hint="Numero carta"
+                    android:inputType="number"
+                    android:padding="8dp" />
+
+                <EditText
+                    android:id="@+id/et_dataScadenzaCarta"
+                    android:layout_width="match_parent"
+                    android:layout_height="60dp"
+                    android:layout_marginBottom="16dp"
+                    android:background="@drawable/edit_text_background"
+                    android:drawableLeft="@drawable/icon_scadenza"
+                    android:drawablePadding="8dp"
+                    android:drawableTint="@color/app_theme"
+                    android:ems="10"
+                    android:hint="Scadenza MM/AA"
+                    android:inputType="text"
+                    android:padding="8dp" />
+
+                <EditText
+                    android:id="@+id/et_CVV"
+                    android:layout_width="match_parent"
+                    android:layout_height="60dp"
+                    android:layout_marginBottom="16dp"
+                    android:background="@drawable/edit_text_background"
+                    android:drawableLeft="@drawable/icon_cvv"
+                    android:drawablePadding="8dp"
+                    android:drawableTint="@color/app_theme"
+                    android:ems="10"
+                    android:hint="CVV"
+                    android:inputType="number"
+                    android:padding="8dp" />
+
+                <Button
+                    android:id="@+id/btnSalvaCarta"
+                    android:layout_width="match_parent"
+                    android:layout_height="60dp"
+                    android:backgroundTint="@color/levander"
+                    android:fontFamily="@font/montserrat"
+                    android:text="Salva metodo di pagamento"
+                    android:textSize="16dp"
+                    android:textStyle="bold"
+                    app:cornerRadius="16dp" />
+            </LinearLayout>
+        </ScrollView>
+    </com.google.android.material.card.MaterialCardView>
+</androidx.constraintlayout.widget.ConstraintLayout>

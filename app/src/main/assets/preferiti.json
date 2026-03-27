@@ -1,0 +1,47 @@
+[
+  {
+    "imgUrl": "https://i0.wp.com/macdailynews.com/wp-content/uploads/2023/02/230227_iphone_15_ultra.png?ssl=1",
+    "nome": "Smartphone XYZ",
+    "valutazioneStelle": 4.5,
+    "valutazioneInNumero": 4.5,
+    "numeroRecensioni": "100",
+    "prezzo": "599",
+    "descrizione": "Un eccellente smartphone con una fotocamera avanzata e prestazioni elevate."
+  },
+  {
+    "imgUrl": "https://th.bing.com/th/id/OIP.jgoe3XdvCI_YMcjCxyaanAAAAA?rs=1&pid=ImgDetMain",
+    "nome": "Tablet ABC",
+    "valutazioneStelle": 3.8,
+    "valutazioneInNumero": 3.8,
+    "numeroRecensioni": "75",
+    "prezzo": "399",
+    "descrizione": "Un tablet versatile con schermo ad alta risoluzione e lunga durata della batteria."
+  },
+  {
+    "imgUrl": "https://www.bhphotovideo.com/images/images2500x2500/asus_ux481fa_db71t_14_zenbook_duo_ux481fa_1570616.jpg",
+    "nome": "Laptop PQR",
+    "valutazioneStelle": 4.2,
+    "valutazioneInNumero": 4.2,
+    "numeroRecensioni": "120",
+    "prezzo": "1099",
+    "descrizione": "Un potente laptop adatto per il lavoro e l'intrattenimento, con design elegante."
+  },
+  {
+    "imgUrl": "https://th.bing.com/th/id/OIP.3r7o2t97Eu63neVTyoso7AHaHa?rs=1&pid=ImgDetMain",
+    "nome": "Smartwatch 123",
+    "valutazioneStelle": 4.0,
+    "valutazioneInNumero": 4.0,
+    "numeroRecensioni": "50",
+    "prezzo": "199",
+    "descrizione": "Uno smartwatch elegante con monitoraggio avanzato della salute e notifiche intelligenti."
+  },
+  {
+    "imgUrl": "https://th.bing.com/th/id/R.ac97e3388eb6d75aaaac81af2e4a33ed?rik=9mK6IJu6hHuGLw&pid=ImgRaw&r=0",
+    "nome": "Cuffie XYZ",
+    "valutazioneStelle": 4.3,
+    "valutazioneInNumero": 4.3,
+    "numeroRecensioni": "90",
+    "prezzo": "149",
+    "descrizione": "Cuffie wireless con audio ad alta definizione e design confortevole per un'esperienza di ascolto ottimale."
+  }
+]

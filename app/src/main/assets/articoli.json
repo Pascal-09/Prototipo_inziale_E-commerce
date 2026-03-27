@@ -1,0 +1,816 @@
+[
+  {
+    "idProdotto": "001",
+    "imgUrl": "https://th.bing.com/th/id/OIP.eVHvVU7_ZM8_WbpBANyBFQAAAA?rs=1&pid=ImgDetMain",
+    "nomeProdotto": "Iphone 15 pro Max",
+    "prezzo": 599.99,
+    "descrizioneProdotto": "Un telefono intelligente con schermo OLED che offre una straordinaria esperienza visiva grazie alla tecnologia avanzata dei display organici a emissione di luce. Il design elegante e sottile del telefono si combina perfettamente con la brillantezza e la vividezza dei colori riprodotti sullo schermo, garantendo un'esperienza visiva coinvolgente e immersiva. Dotato di risoluzione ultra HD, questo schermo OLED offre dettagli nitidi e una gamma dinamica eccezionale, che rende ogni immagine, video e contenuto multimediale davvero spettacolare. Grazie alla tecnologia OLED, gli neri sono profondi e ricchi, mentre i colori sono vibranti e accurati, offrendo un contrasto straordinario e una resa dei colori realistica. Con il telefono intelligente dotato di schermo OLED, potrai godere di un'esperienza visiva senza compromessi, sia che tu stia guardando film, giocando ai tuoi giochi preferiti o navigando sul web",
+    "categoriaProdotto": "Elettronica",
+    "sottocategoriaProdotto": "Telefonia",
+    "venditoreProdotto": "TechStore",
+    "numeroRecensioni": 35,
+    "valutazioneStelle": 4.5
+  },
+  {
+    "idProdotto": "002",
+    "imgUrl": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcToaUtwlKcDopsD6VoBwKdiUdY8zN65eImG70NaomXDlkSC-Pf08bPfsjksYP81wXv8UDUaSsRMZKUDtDkuWCgQ8OVWV0lzlEA30wr39TM_7RhKReh-RkUlGg",
+    "nomeProdotto": "Ipad pro 12.9 (2024)",
+    "prezzo": 399.99,
+    "descrizioneProdotto": "Un tablet versatile con processore quad-core progettato per soddisfare le esigenze di multitasking e prestazioni elevate. Dotato di un potente processore quad-core, questo tablet offre prestazioni fluide e reattive in qualsiasi attività, dall'editing di documenti alla riproduzione di video in streaming e al gaming. La sua versatilità lo rende ideale sia per l'uso professionale che per l'intrattenimento, consentendo agli utenti di lavorare in modo produttivo durante il giorno e di rilassarsi con giochi e media di alta qualità durante la sera. Con un design elegante e leggero, è facile da trasportare ovunque tu vada, consentendoti di rimanere connesso e produttivo ovunque ti trovi. Lo schermo ad alta risoluzione offre un'esperienza visiva nitida e coinvolgente, mentre la batteria a lunga durata garantisce ore di utilizzo senza interruzioni. Grazie al suo processore quad-core, questo tablet offre potenza e versatilità in un unico dispositivo, adatto a soddisfare le esigenze di utenti professionali, studenti e appassionati di tecnologia.",
+    "categoriaProdotto": "Elettronica",
+    "sottocategoriaProdotto": "Tablet",
+    "venditoreProdotto": "GadgetShop",
+    "numeroRecensioni": 20,
+    "valutazioneStelle": 4.0
+  },
+  {
+    "idProdotto": "003",
+    "imgUrl": "https://adminapi.applegadgetsbd.com/storage/media/large/Pixel-Tablet-(3)-8658.jpg",
+    "nomeProdotto": "Pixel Tablet",
+    "prezzo": 299.99,
+    "descrizioneProdotto": "Il Pixel tablet è la tua piattaforma portatile per l'intrattenimento e la produttività. Con un display ad alta risoluzione e un potente processore, questo tablet offre un'esperienza multimediale senza compromessi. Grazie al sistema operativo Android avanzato, puoi accedere a un'ampia gamma di app, giochi e contenuti multimediali direttamente dal tuo dispositivo. Connettiti facilmente alla rete Wi-Fi o utilizza la connettività cellulare per rimanere sempre connesso ovunque tu vada. Con una batteria a lunga durata, puoi goderti ore di utilizzo senza dover ricaricare frequentemente. Dal multitasking alla creazione di contenuti, il Tablet XYZ si adatta alle tue esigenze quotidiane con facilità e stile.",
+    "categoriaProdotto": "Elettronica",
+    "sottocategoriaProdotto": "Tablet",
+    "venditoreProdotto": "TechStore",
+    "numeroRecensioni": 25,
+    "valutazioneStelle": 4.2
+  },
+  {
+    "idProdotto": "002",
+    "imgUrl": "https://th.bing.com/th/id/OIP.REsAq-NQnemA9plB8VoC_AHaHa?rs=1&pid=ImgDetMain",
+    "nomeProdotto": "Apple Watch (SE)",
+    "prezzo": 199.99,
+    "descrizioneProdotto": "Lo Smartwatch ABC è progettato per essere il tuo compagno intelligente in ogni momento della giornata. Con un elegante display touchscreen a colori e un design leggero e confortevole, questo smartwatch si adatta perfettamente al tuo polso. Grazie alle sue numerose funzionalità, è molto più di un semplice orologio. Puoi monitorare il tuo battito cardiaco, tenere traccia dei tuoi passi, monitorare il tuo sonno e persino ricevere notifiche direttamente dal tuo telefono, tutto con un semplice sguardo al polso. Con la sua resistenza all'acqua, puoi indossarlo anche durante le attività sportive e gli allenamenti senza preoccupazioni. Inoltre, la lunga durata della batteria garantisce che il tuo Smartwatch ABC ti accompagni per tutta la giornata senza doverlo ricaricare frequentemente. Dai un'accelerata alla tua giornata con lo Smartwatch ABC!",
+    "categoriaProdotto": "Elettronica",
+    "sottocategoriaProdotto": "Smartwatch",
+    "venditoreProdotto": "TechStore",
+    "numeroRecensioni": 15,
+    "valutazioneStelle": 4.0
+  },
+  {
+    "idProdotto": "004",
+    "imgUrl": "https://th.bing.com/th/id/OIP.HBCLW1YHZFsqh2MLZttzvAHaIK?rs=1&pid=ImgDetMain",
+    "nomeProdotto": "Airpods pro max",
+    "prezzo": 99.99,
+    "descrizioneProdotto": "Le Cuffie XYZ offrono un'esperienza sonora eccezionale ovunque tu vada. Con un design confortevole e leggero, queste cuffie ti permettono di immergerti completamente nella tua musica preferita senza sacrificare il comfort. Grazie alla tecnologia di cancellazione attiva del rumore, puoi isolarti dai rumori esterni e concentrarti solo sulla tua musica. Con un suono ricco e dettagliato e bassi potenti, le Cuffie XYZ ti offrono un'esperienza acustica straordinaria su ogni genere musicale. Sia che tu sia in viaggio, in palestra o a casa, queste cuffie sono il compagno ideale per i tuoi momenti musicali.",
+    "categoriaProdotto": "Elettronica",
+    "sottocategoriaProdotto": "Cuffie",
+    "venditoreProdotto": "TechStore",
+    "numeroRecensioni": 20,
+    "valutazioneStelle": 4.3
+  },
+
+
+  {
+    "idProdotto": "008",
+    "imgUrl": "https://th.bing.com/th/id/OIP.fTeyL1h6Oj1mNf3JA8rmgwHaHa?rs=1&pid=ImgDetMain",
+    "nomeProdotto": "Tavolo da Pranzo XYZ",
+    "prezzo": 799.99,
+    "descrizioneProdotto": "Un elegante tavolo da pranzo in legno massello",
+    "categoriaProdotto": "Arredamento",
+    "sottocategoriaProdotto": "Tavoli",
+    "venditoreProdotto": "HomeDecor",
+    "numeroRecensioni": 10,
+    "valutazioneStelle": 4.8
+  },
+  {
+    "idProdotto": "009",
+    "imgUrl": "https://www.ideadesigncasa.org/wp-content/uploads/2020/05/IKEA-divani-primavera-13.jpg",
+    "nomeProdotto": "Divano Modulare 'ComfortPlus'",
+    "prezzo": 1499.99,
+    "descrizioneProdotto": "Questo divano modulare 'ComfortPlus' è progettato per offrire il massimo comfort e versatilità nella tua casa. Realizzato con materiali di alta qualità e imbottitura extra spessa, offre un'esperienza di seduta lussuosa e supporto ottimale. Il design modulare consente di personalizzare la disposizione del divano per adattarsi perfettamente al tuo spazio e alle tue esigenze. Con rivestimenti disponibili in una vasta gamma di colori e tessuti, puoi scegliere l'opzione che si abbina meglio al tuo stile e alla tua decorazione. Con il divano modulare 'ComfortPlus', puoi creare un ambiente accogliente e invitante in salotto o sala famiglia.",
+    "categoriaProdotto": "Arredamento",
+    "sottocategoriaProdotto": "Divani",
+    "venditoreProdotto": "HomeDecor",
+    "numeroRecensioni": 12,
+    "valutazioneStelle": 4.9
+  },
+  {
+    "idProdotto": "010",
+    "imgUrl": "https://th.bing.com/th/id/OIP.lkKnkkEe_aRo8V-M7I38BwHaKP?rs=1&pid=ImgDetMain",
+    "nomeProdotto": "Tavolino da Salotto",
+    "prezzo": 299.99,
+    "descrizioneProdotto": "Aggiungi un tocco di classe al tuo salotto con il tavolino da salotto 'Elegance'. Realizzato con una combinazione di legno massello e vetro temperato, questo tavolino unisce stile e funzionalità in modo impeccabile. La sua elegante superficie in vetro offre un tocco moderno, mentre il telaio in legno massello garantisce robustezza e durata nel tempo. Con il suo design a due livelli, offre spazio aggiuntivo per riporre riviste, telecomandi o altri oggetti essenziali del salotto. Il tavolino da salotto 'Elegance' è il complemento perfetto per qualsiasi arredamento contemporaneo.",
+    "categoriaProdotto": "Arredamento",
+    "sottocategoriaProdotto": "Tavoli",
+    "venditoreProdotto": "HomeDecor",
+    "numeroRecensioni": 8,
+    "valutazioneStelle": 4.7
+  }, {
+  "idProdotto": "011",
+  "imgUrl": "https://www.ikea.com/my/en/images/products/tertial-work-lamp-dark-grey__0879117_pe622662_s5.jpg?f=g",
+  "nomeProdotto": "Lampada da Scrivania 'Lumos'",
+  "prezzo": 199.99,
+  "descrizioneProdotto": "Luminosa e stilosa, questa lampada da terra 'Lumos' è ideale per illuminare qualsiasi ambiente.",
+  "categoriaProdotto": "Arredamento",
+  "sottocategoriaProdotto": "Illuminazione",
+  "venditoreProdotto": "LightUp",
+  "numeroRecensioni": 5,
+  "valutazioneStelle": 4.5
+},
+  {
+    "idProdotto": "012",
+    "imgUrl": "https://www.ikea.com/ca/en/images/products/malm-desk-brown-stained-ash-veneer__0657142_pe709629_s5.jpg?f=s",
+    "nomeProdotto": "Scrivania 'WorkSmart'",
+    "prezzo": 649.99,
+    "descrizioneProdotto": "Scrivania 'WorkSmart', perfetta per l'ufficio o lo studio in casa. Realizzata in legno di quercia resistente, dotata di cassetti ampi e una superficie spaziosa per un'organizzazione ottimale del lavoro.",
+    "categoriaProdotto": "Arredamento",
+    "sottocategoriaProdotto": "Scrivanie",
+    "venditoreProdotto": "OfficeDecor",
+    "numeroRecensioni": 9,
+    "valutazioneStelle": 4.8
+  },
+  {
+  "idProdotto": "013",
+  "imgUrl": "https://www.ikea.com/ext/ingkadam/m/5a81d0d1a32585e2/original/PH165605-crop001.jpg?f=xl",
+  "nomeProdotto": "Sedia Ergonomica 'SitWell'",
+  "prezzo": 349.99,
+  "descrizioneProdotto": "Progettata per il comfort, la 'SitWell' è la sedia ergonomica che combina stile e funzionalità.",
+  "categoriaProdotto": "Arredamento",
+  "sottocategoriaProdotto": "Sedie",
+  "venditoreProdotto": "OfficeLux",
+  "numeroRecensioni": 20,
+  "valutazioneStelle": 4.6
+},
+
+
+
+
+  {
+    "idProdotto": "014",
+    "imgUrl": "https://s3.amazonaws.com/images.ecwid.com/images/28621228/1411800887.jpg",
+    "nomeProdotto": "Monopoly Classic",
+    "prezzo": 29.99,
+    "descrizioneProdotto": "Il classico gioco da tavolo Monopoly, perfetto per serate divertenti in famiglia o con gli amici.",
+    "categoriaProdotto": "Svago",
+    "sottocategoriaProdotto": "Giochi da tavolo",
+    "venditoreProdotto": "FunGames",
+    "numeroRecensioni": 50,
+    "valutazioneStelle": 4.8
+  },
+  {
+    "idProdotto": "016",
+    "imgUrl": "https://resources.claroshop.com/imagenes-sanborns-ii/1200/653569833994.jpg",
+    "nomeProdotto": "Jenga",
+    "prezzo": 24.99,
+    "descrizioneProdotto": "Jenga è un classico gioco di abilità e strategia che mette alla prova la tua destrezza e nervi saldi! Composto da blocchi di legno che vanno impilati uno sopra l'altro per creare una torre instabile, il tuo obiettivo è quello di rimuovere un blocco alla volta senza far crollare l'intera struttura. Con una tensione crescente ad ogni mossa, Jenga promette momenti di divertimento e suspense per giocatori di tutte le età. Ideale per feste, riunioni familiari o semplicemente una serata tra amici, Jenga è un'aggiunta imprescindibile per il tuo arsenale di giochi da tavolo!",
+    "categoriaProdotto": "Svago",
+    "sottocategoriaProdotto": "Giochi da tavolo",
+    "venditoreProdotto": "FunGames",
+    "numeroRecensioni": 45,
+    "valutazioneStelle": 4.6
+  },
+  {
+    "idProdotto": "017",
+    "imgUrl": "https://images-na.ssl-images-amazon.com/images/I/81opH9myAfL._AC_SX522_.jpg",
+    "nomeProdotto": "Uno",
+    "prezzo": 39.99,
+    "descrizioneProdotto": "Uno è un gioco di carte classico e divertente, perfetto per tutta la famiglia. Il suo obiettivo è semplice: sbarazzarsi di tutte le proprie carte prima degli avversari. Con carte speciali che possono ribaltare il gioco in un istante e far cambiare le sorti della partita, Uno promette divertimento e suspense ad ogni mano. Che tu stia giocando con amici o in famiglia, Uno è sempre una scelta vincente per una serata divertente e competitiva.",
+    "categoriaProdotto": "Svago",
+    "sottocategoriaProdotto": "Giochi da tavolo",
+    "venditoreProdotto": "BoardGameWorld",
+    "numeroRecensioni": 55,
+    "valutazioneStelle": 4.8
+  },
+  {
+    "idProdotto": "019",
+    "imgUrl": "https://cdn.awsli.com.br/600x700/1316/1316335/produto/76784494/09cb52be7c.jpg",
+    "nomeProdotto": "Funko Pop! Iron Man",
+    "prezzo": 14.99,
+    "descrizioneProdotto": "Figura da collezione Funko Pop! di Iron Man, ideale per i fan del Marvel Universe.",
+    "categoriaProdotto": "Svago",
+    "sottocategoriaProdotto": "Collezionismo",
+    "venditoreProdotto": "Collector's Heaven",
+    "numeroRecensioni": 40,
+    "valutazioneStelle": 4.7
+  },
+  {
+    "idProdotto": "020",
+    "imgUrl": "https://asset.conrad.com/media10/isa/160267/c1/-/en/001934660PI02/image.jpg",
+    "nomeProdotto": "LEGO Star Wars Millennium Falcon",
+    "prezzo": 159.99,
+    "descrizioneProdotto": "Ecco il Millennium Falcon LEGO Star Wars, pronto per portarti in un'avventura epica attraverso la galassia. Costruito con dettagli accurati e fedeli al film, questo set ti permette di ricreare le emozionanti battaglie spaziali e le audaci fughe che hanno reso famoso questo iconico vascello. Con la sua struttura modulare e gli accessori inclusi, potrai personalizzare il tuo Millennium Falcon per adattarlo a qualsiasi missione. Che tu sia un ribelle in fuga dall'Impero o un cacciatore di taglie in cerca di tesori nascosti, il Millennium Falcon sarà sempre il tuo migliore alleato nelle avventure galattiche.",
+    "categoriaProdotto": "Svago",
+    "sottocategoriaProdotto": "Collezionismo",
+    "venditoreProdotto": "BrickMaster",
+    "numeroRecensioni": 80,
+    "valutazioneStelle": 4.9
+  },
+  {
+    "idProdotto": "021",
+    "imgUrl": "https://cdn.popcultcha.com.au/media/catalog/product/cache/207e23213cf636ccdef205098cf3c8a3/b/a/ban62125-one-piece-monkey-d.-luffy-imagination-works-6.5_-action-figure-01.png",
+    "nomeProdotto": "Action Figure monkey-d-luffy",
+    "prezzo": 24.99,
+    "descrizioneProdotto": "Monkey D. Luffy, noto anche come 'Cappello di Paglia', è il leggendario pirata protagonista del famoso manga e anime One Piece. Questo action figure cattura perfettamente l'essenza del carismatico capitano dei Pirati di Cappello di Paglia. Con il suo cappello di paglia distintivo, il sorriso fiducioso e la sua postura da combattimento, questa figura è un must per ogni fan della serie. Aggiungi Monkey D. Luffy alla tua collezione e preparati a solcare i mari alla ricerca del leggendario One Piece!",
+    "categoriaProdotto": "Svago",
+    "sottocategoriaProdotto": "Collezionismo",
+    "venditoreProdotto": "Collector's Heaven",
+    "numeroRecensioni": 35,
+    "valutazioneStelle": 4.5
+  },
+
+  {
+    "idProdotto": "024",
+    "imgUrl": "https://images-na.ssl-images-amazon.com/images/I/51SQQbUtUdL._SL1448_.jpg",
+    "nomeProdotto": "PlayStation 5",
+    "prezzo": 499.99,
+    "descrizioneProdotto": "Immergiti in un'esperienza di gioco senza precedenti con la rivoluzionaria PlayStation 5. Dotata di una potenza di elaborazione incredibile e di grafica all'avanguardia, la PS5 ti offre un'esperienza di gioco coinvolgente e fluida come mai prima d'ora. Goditi i giochi più recenti con una qualità visiva straordinaria, grazie alla tecnologia di rendering avanzata e alle funzionalità di tracciamento dei raggi per una resa grafica incredibilmente realistica. La PS5 offre anche un'ampia varietà di titoli esclusivi e di terze parti, garantendo un'esperienza di gioco diversificata e appassionante per tutti i gusti. Con funzionalità innovative come l'audio 3D e il feedback aptico dei controller DualSense, la PS5 ti trasporta in mondi virtuali ricchi di dettagli e emozioni. Preparati a vivere l'emozione del gaming di nuova generazione con PlayStation 5.",
+    "categoriaProdotto": "Svago",
+    "sottocategoriaProdotto": "Console",
+    "venditoreProdotto": "GameStop",
+    "numeroRecensioni": 120,
+    "valutazioneStelle": 4.9
+  },
+  {
+    "idProdotto": "025",
+    "imgUrl": "https://th.bing.com/th/id/R.2f16856fe151ca08ab8b2e2e1bbc8c58?rik=y%2bPDBpRFPbulTQ&pid=ImgRaw&r=0",
+    "nomeProdotto": "Xbox Series X",
+    "prezzo": 499.99,
+    "descrizioneProdotto": "Esperienza il futuro del gaming con la potente Xbox Series X. Dotata di un processore personalizzato e una GPU Radeon RDNA 2, questa console offre prestazioni di gioco all'avanguardia, con grafica ad alta definizione e tempi di caricamento rapidi. Grazie al supporto per risoluzioni fino a 8K e frame rate fino a 120fps, immergiti in mondi virtuali incredibilmente realistici e fluidi. La tecnologia di ray tracing offre effetti luminosi e riflessi ultra-realistici, mentre il supporto per l'audio 3D ti trasporta in un'esperienza sonora coinvolgente. Con un'ampia gamma di titoli esclusivi e retrocompatibilità con giochi delle generazioni precedenti, la Xbox Series X è la scelta definitiva per gli appassionati di gaming che cercano prestazioni senza compromessi e un'esperienza di gioco di livello superiore.",
+    "categoriaProdotto": "Svago",
+    "sottocategoriaProdotto": "Console",
+    "venditoreProdotto": "GameHub",
+    "numeroRecensioni": 110,
+    "valutazioneStelle": 4.8
+  },
+  {
+    "idProdotto": "026",
+    "imgUrl": "https://i.extremetech.com/imagery/content-types/01vMNvqBXBfWtZvtZkvhvLs/hero-image.jpg",
+    "nomeProdotto": "Nintendo Switch",
+    "prezzo": 299.99,
+    "descrizioneProdotto": "Nintendo Switch è la console ibrida di Nintendo che offre un'esperienza di gioco unica. Con la sua versatilità, puoi giocare sia in modalità TV che portatile, passando senza interruzioni da un'esperienza di gioco sul grande schermo a una sul piccolo schermo. La sua innovativa tecnologia Joy-Con consente di giocare in modi diversi: puoi usare i Joy-Con come controller tradizionali, dividerli per un'esperienza multiplayer immediata con un amico, o utilizzarli come controller wireless per un'esperienza di gioco più dinamica. Con un'ampia libreria di giochi che spazia dai classici di Nintendo alle ultime uscite, Nintendo Switch offre qualcosa per tutti i tipi di giocatori. Grazie alla sua portabilità, puoi portare i tuoi giochi preferiti ovunque tu vada e goderti l'esperienza di gioco Nintendo a casa, in viaggio o con gli amici",
+    "categoriaProdotto": "Svago",
+    "sottocategoriaProdotto": "Console",
+    "venditoreProdotto": "GameZone",
+    "numeroRecensioni": 95,
+    "valutazioneStelle": 4.7
+  },
+  {
+    "idProdotto": "027",
+    "imgUrl": "https://th.bing.com/th/id/OIP.0vvZKSQuli0PKdN73szfNAHaKf?rs=1&pid=ImgDetMain",
+    "nomeProdotto":"Dragonball AF Vol.1 (Toyble)",
+    "prezzo": 19.99,
+    "descrizioneProdotto": "Esplora un nuovo capitolo dell'universo Dragon Ball con Dragon Ball AF Volume 1 di Toyble, il tanto atteso seguito di Dragon Ball GT. Dopo gli eventi conclusivi di GT, i nostri eroi si trovano di fronte a nuove sfide e avventure ancora più intense. In Dragon Ball AF, Goku e i suoi amici si imbarcano in un viaggio epico attraverso mondi sconosciuti, affrontando minacce sempre più potenti e scoprendo nuovi livelli di potere. Tra i nuovi personaggi introdotti c'è Zaiko, un misterioso guerriero dotato di un incredibile potenziale e legami oscuri con il passato di Goku. Combattimenti spettacolari, nuovi nemici e sorprendenti alleanze ti aspettano in questo volume che promette di portarti in un'esperienza di Dragon Ball completamente nuova e entusiasmante",
+    "categoriaProdotto": "Svago",
+    "sottocategoriaProdotto": "Fumetti",
+    "venditoreProdotto": "ComicWorld",
+    "numeroRecensioni": 35,
+    "valutazioneStelle": 4.5
+  },
+  {
+    "idProdotto": "028",
+    "imgUrl": "https://vignette.wikia.nocookie.net/dbaf/images/5/5b/DBAF_Vol2.PNG/revision/latest?cb=20120118013244",
+    "nomeProdotto":"Dragonball AF Vol.2 (Toyble)",
+    "prezzo": 19.99,
+    "descrizioneProdotto": "Nel Volume 2 di Dragon Ball AF, l'azione raggiunge livelli epici mentre Goku e i suoi amici affrontano sfide sempre più impegnative. Questo volume presenta una serie di nuovi personaggi, tra cui potenti alleati e formidabili nemici, ciascuno con un ruolo cruciale nella battaglia per il destino dell'universo. I lettori saranno trascinati in una serie di scontri mozzafiato, con combattimenti che mettono alla prova le abilità e la determinazione dei nostri eroi. Inoltre, il Volume 2 svela nuovi dettagli sul passato di Goku e sulle origini dei suoi avversari, portando a rivelazioni scioccanti e sconvolgenti che cambieranno il corso della storia. Con una trama avvincente e momenti emozionanti, il Volume 2 di Dragon Ball AF promette di tenere i lettori sul bordo del loro sedile mentre si immergono in un'avventura indimenticabile nel mondo di Dragon Ball.",
+    "categoriaProdotto": "Svago",
+    "sottocategoriaProdotto": "Fumetti",
+    "venditoreProdotto": "ComicWorld",
+    "numeroRecensioni": 35,
+    "valutazioneStelle": 4.5
+  },
+  {
+    "idProdotto": "029",
+    "imgUrl": "https://th.bing.com/th/id/R.5a3ea802d13de63fdd9ab1e449fc8ba5?rik=syrCeCirk%2fvzTA&riu=http%3a%2f%2f4.bp.blogspot.com%2f-zE9XiWPbqOM%2fT7G--MA2sJI%2fAAAAAAAAAnU%2f0HO-uTfhGh4%2fs1600%2fToyble%2bAF%2bVol%2b3.png&ehk=PSvv9G%2f3Y4C%2biybFiKasEUdSfEuP9EPzNlBpGK8AOag%3d&risl=&pid=ImgRaw&r=0",
+    "nomeProdotto":"Dragonball AF Vol.3 (Toyble)",
+    "prezzo": 19.99,
+    "descrizioneProdotto": "Nel Volume 3 di Dragon Ball AF, l'azione raggiunge livelli ancora più epici. Mentre Goku e i suoi amici si preparano per il confronto finale con Zaiko, devono affrontare nuove sfide e nemici ancora più potenti lungo il loro cammino. Questo volume offre ai lettori una dose ancora più intensa di combattimenti mozzafiato, con nuove trasformazioni, tecniche speciali e alleanze improbabili che mettono alla prova le abilità e la determinazione dei nostri eroi. Inoltre, scopriremo finalmente la vera natura di Zaiko e le sue vere intenzioni, svelando segreti scioccanti che cambieranno per sempre il destino dell'universo Dragon Ball. Preparati per un'esperienza avvincente che porterà l'azione e l'avventura di Dragon Ball a nuove vette, nel Volume 3 di Dragon Ball AF.",
+    "categoriaProdotto": "Svago",
+    "sottocategoriaProdotto": "Fumetti",
+    "venditoreProdotto": "ComicWorld",
+    "numeroRecensioni": 35,
+    "valutazioneStelle": 4.5
+  },
+  {
+    "idProdotto": "030",
+    "imgUrl": "https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https:%2F%2Fblog.kakaocdn.net%2Fdn%2FTZpG2%2FbtsBiV9UvK2%2FWaB4ekSWZyiAtYktR5DGuK%2Fimg.jpg",
+    "nomeProdotto": "The Legend of Zelda: Breath of the Wild (Switch)",
+    "prezzo": 59.99,
+    "descrizioneProdotto": "Un'avventura epica nel mondo di Hyrule con 'The Legend of Zelda: Breath of the Wild' per Nintendo Switch.",
+    "categoriaProdotto": "Svago",
+    "sottocategoriaProdotto": "Videogiochi",
+    "venditoreProdotto": "GameZone",
+    "numeroRecensioni": 85,
+    "valutazioneStelle": 2.9
+  },
+  {
+    "idProdotto": "031",
+    "imgUrl": "https://www.psu.com/wp/wp-content/uploads/2020/07/marvels-spider-man-miles-morales-ps5-cover-art-revealed-by-playstation-1.jpg",
+    "nomeProdotto": "Spider-Man: Miles Morales (ps5)",
+    "prezzo": 59.99,
+    "descrizioneProdotto": "Tuffati nell'avventura di Miles Morales mentre protegge New York City con i suoi nuovi poteri da Spider-Man. Esplora una nuova storia ricca di azione, emozioni e avventure mentre affronti nuovi nemici e proteggi la città dagli attacchi criminali.",
+    "categoriaProdotto": "Svago",
+    "sottocategoriaProdotto": "Videogiochi",
+    "venditoreProdotto": "GameZone",
+    "numeroRecensioni": 85,
+    "valutazioneStelle": 4.9
+  },
+  {
+    "idProdotto": "032",
+    "imgUrl": "https://i5.walmartimages.com.mx/mg/gm/1p/images/product-images/img_large/00088984277931l.jpg?odnHeight=612&odnWidth=612&odnBg=FFFFFF",
+    "nomeProdotto": "Halo Infinite (xbox)",
+    "prezzo": 59.99,
+    "descrizioneProdotto": "orna nel mondo di Master Chief con l'ultima avventura della serie Halo. Combatti contro il malvagio Covenant e scopri i misteri di un anello Halo gigante mentre difendi l'umanità dalla distruzione imminente.",
+    "categoriaProdotto": "Svago",
+    "sottocategoriaProdotto": "Videogiochi",
+    "venditoreProdotto": "GameZone",
+    "numeroRecensioni": 85,
+    "valutazioneStelle": 3.2
+  },
+
+
+
+
+
+
+
+
+  {
+    "idProdotto": "033",
+    "imgUrl": "https://www.apteekkituotteet.fi/WebRoot/Euran/Shops/Eura/Products/6432100003324/MultivitaPlus250.jpg",
+    "nomeProdotto": "MultiVita Plus",
+    "prezzo": 19.99,
+    "descrizioneProdotto": "Integratore multivitaminico completo per il sostegno del sistema immunitario, la riduzione della stanchezza e l'aiuto alle funzioni cognitive. Contiene 12 vitamine essenziali e 8 minerali selezionati.",
+    "categoriaProdotto": "Benessere",
+    "sottocategoriaProdotto": "Integratori",
+    "venditoreProdotto": "NutriHealth",
+    "numeroRecensioni": 120,
+    "valutazioneStelle": 4.5
+  },
+
+
+  {
+    "idProdotto": "034",
+    "imgUrl": "https://montefarmaco.com/wp-content/uploads/2020/02/Vitalmix_Junior.jpg",
+    "nomeProdotto": "ViltaMix",
+    "prezzo": 10.99,
+    "descrizioneProdotto": "Vitalmix® Junior è un integratore alimentare contenente Vitamine del Gruppo B e il Magnesio che contribuiscono a favorire il normale metabolismo energetico e con l’acido folico alla riduzione di stanchezza e affaticamento. In particolare, la Vitamina B5 (Acido Pantotenico) e la Vitamina B1 (Tiamina) contribuiscono al normale funzionamento del sistema nervoso e della funzione psicologica. Echinacea e Acerola favoriscono le naturali difese dell’organismo. La Vitamina D contribuisce alla funzione muscolare e alle ossa.\n\nSenza glutine naturlamente privo di lattosio.",
+    "categoriaProdotto": "Benessere",
+    "sottocategoriaProdotto": "Integratori",
+    "venditoreProdotto": "NutriHealth",
+    "numeroRecensioni": 120,
+    "valutazioneStelle": 4.5
+  },
+
+  {
+    "idProdotto": "035",
+    "imgUrl": "https://m.media-amazon.com/images/I/71RF6CVd6-L._AC_SL1500_.jpg",
+    "nomeProdotto": "Be-Total",
+    "prezzo": 6.99,
+    "descrizioneProdotto": "Be-Total Advance B12 è un integratore alimentare specificatamente formulato per fornire un sostegno all'organismo in caso di stanchezza fisica e mentale.Dopo i 50 anni, la capacità di assorbimento di alcuni nutrienti essenziali, tra i quali in particolare la vitamina B12, si riduce fisiologicamente causando spossatezza e stanchezza, sia fisica che mentale.",
+    "categoriaProdotto": "Benessere",
+    "sottocategoriaProdotto": "Integratori",
+    "venditoreProdotto": "NutriHealth",
+    "numeroRecensioni": 120,
+    "valutazioneStelle": 4.5
+  },
+
+
+  {
+    "idProdotto": "036",
+    "imgUrl": "https://contents.mediadecathlon.com/p1846275/k$1553329be0591f35ab5e3afa2d8217fd/sq/Barrette+proteiche+cioccolato+nocciole+x4.jpg",
+    "nomeProdotto": "ProFit ChocoBar",
+    "prezzo": 2.49,
+    "descrizioneProdotto": "Barretta proteica deliziosa e nutriente, con un alto contenuto di proteine (20g) e pochi zuccheri aggiunti. Ideale come spuntino post-allenamento o per soddisfare la fame durante la giornata.",
+    "categoriaProdotto": "Benessere",
+    "sottocategoriaProdotto": "Snack Energetici",
+    "venditoreProdotto": "FitFoods",
+    "numeroRecensioni": 75,
+    "valutazioneStelle": 1.2
+  },
+
+
+  {
+    "idProdotto": "037",
+    "imgUrl": "https://img.grouponcdn.com/deal/4JyccadHaD8X3NoEMds91KsSqU5P/4J-1108x664/v1/c870x524.jpg",
+    "nomeProdotto": "Energy Chocolate",
+    "prezzo": 5.49,
+    "descrizioneProdotto": "Barretta utile per sopperire al fabbisogno proteico ed energetico dopo un’intensa attività fisica e muscolare. in vendita online su www.tuttofarma.it  Le barrette sono arricchite con vitamine e minerali, con un basso contenuto di grassi",
+    "categoriaProdotto": "Benessere",
+    "sottocategoriaProdotto": "Snack Energetici",
+    "venditoreProdotto": "FitFoods",
+    "numeroRecensioni": 75,
+    "valutazioneStelle": 3.2
+  },
+
+  {
+    "idProdotto": "038",
+    "imgUrl": "https://www.bestbody.it/data/prod/img/energybar-35g--1.jpg",
+    "nomeProdotto": "EnergyBar fragola",
+    "prezzo": 9.49,
+    "descrizioneProdotto": "Energybar è un mix di carboidrati con riso soffiato e frutta vera. 30 g di carboidrati per barretta. Barretta specifica per il reintegro di energia rapida durante l'esercizio, con riso soffiato e purea di frutta.",
+    "categoriaProdotto": "Benessere",
+    "sottocategoriaProdotto": "Snack Energetici",
+    "venditoreProdotto": "FitFoods",
+    "numeroRecensioni": 75,
+    "valutazioneStelle": 4.2
+  },
+
+  {
+    "idProdotto": "039",
+    "imgUrl": "https://www.miglioretermometro.it/wp-content/uploads/2020/05/termometro-digitale-infrarossi-misurazione-febbre-adulti-piccoli-no-contact-per-corpo-e-superfici-_2.jpg",
+    "nomeProdotto": "Termometro Digitale",
+    "prezzo": 9.99,
+    "descrizioneProdotto": "Termometro digitale preciso e affidabile per misurazioni rapide e accurate della temperatura corporea. Design compatto e facile da usare, ideale per adulti e bambini.",
+    "categoriaProdotto": "Benessere",
+    "sottocategoriaProdotto": "Articoli Sanitari",
+    "venditoreProdotto": "HealthMate",
+    "numeroRecensioni": 150,
+    "valutazioneStelle": 4.7
+  },
+
+  {
+    "idProdotto": "040",
+    "imgUrl": "https://images-na.ssl-images-amazon.com/images/I/81vstfuHCwL._AC_SL1500_.jpg",
+    "nomeProdotto": "Misuratore pressione",
+    "prezzo": 19.99,
+    "descrizioneProdotto": "Misuratore di pressione sanguigna che offre letture accurate e di facile comprensione per un quadro più completo della salute cardiaca ovunque sei.\nDotato di bracciale per il braccio superiore, X2 Basic semplifica il monitoraggio della pressione arteriosa, rilevando un eventuale ipertensione o irregolarità del battito cardiaco (aritmia). Grazie al\ndesign portatile e alla semplicità di utilizzo, con X2 Basic diventa davvero facile controllare la salute del tuo cuore direttamente a casa tua o in viaggio.",
+    "categoriaProdotto": "Benessere",
+    "sottocategoriaProdotto": "Articoli Sanitari",
+    "venditoreProdotto": "HealthMate",
+    "numeroRecensioni": 150,
+    "valutazioneStelle": 4.7
+  },
+
+
+  {
+    "idProdotto": "041",
+    "imgUrl": "https://www.lampa.it/cat/lg/AZ/A/AM419626-S-01.jpg?t=1576577545",
+    "nomeProdotto": "Amuchina Gel X",
+    "prezzo": 9.99,
+    "descrizioneProdotto": "Gel antisettico, studiato per disinfettare a fondo la pelle delle mani. La sua particolare formulazione è in grado di ridurre efficacemente in pochi secondi germi e batteri presenti sulla cute. Amuchina gel x-germ disinfettante mani è attivo su virus, funghi e batteri.",
+    "categoriaProdotto": "Benessere",
+    "sottocategoriaProdotto": "Articoli Sanitari",
+    "venditoreProdotto": "HealthMate",
+    "numeroRecensioni": 110,
+    "valutazioneStelle": 3.7
+  },
+
+
+  {
+    "idProdotto": "042",
+    "imgUrl": "https://i.pinimg.com/originals/ae/20/9c/ae209c089bf8a3f49bc95727a5d554e4.jpg",
+    "nomeProdotto": "Creme Argania",
+    "prezzo": 5.99,
+    "descrizioneProdotto": "Creme idratante per le mani a base di ingredienti naturali, come burro di karitè, olio di cocco e aloe vera. Idrata, ammorbidisce e protegge la pelle dalle aggressioni esterne.",
+    "categoriaProdotto": "Benessere",
+    "sottocategoriaProdotto": "Cura del corpo",
+    "venditoreProdotto": "NatureCare",
+    "numeroRecensioni": 100,
+    "valutazioneStelle": 4.6
+  },
+
+  {
+    "idProdotto": "042",
+    "imgUrl": "https://images-na.ssl-images-amazon.com/images/I/71gSI1SocpL._AC_SL1500_.jpg",
+    "nomeProdotto": "Creme Molton Brown",
+    "prezzo": 9.99,
+    "descrizioneProdotto": "Queste creme rappresentano la massima espressione del metodo galenico grazie all’interpretazione originale del laboratorio svizzero Just. Unendo la tradizione dei preparati galenici a base di piante officinali con un processo produttivo all’avanguardia, ogni Crema Dermoattiva combina ingredienti emollienti e protettivi con un cuore di oli essenziali ed estratti vegetali pregiati, molto attivi e concentrati",
+    "categoriaProdotto": "Benessere",
+    "sottocategoriaProdotto": "Cura del corpo",
+    "venditoreProdotto": "NatureCare",
+    "numeroRecensioni": 10,
+    "valutazioneStelle": 2.6
+  },
+
+  {
+    "idProdotto": "043",
+    "imgUrl": "https://th.bing.com/th/id/R.25381b14db0a790b014f0def19007578?rik=IIezTs6p5aKaSw&riu=http%3a%2f%2fs1.vivre.eu%2fupload%2f2021%2f08%2f611a686656a580.84388561.jpg&ehk=WXz4HiUjb7naBdoZdUHnIEBYgIVUctOQO9yBrKFqgO8%3d&risl=&pid=ImgRaw&r=0",
+    "nomeProdotto": "Creme Botanicals",
+    "prezzo": 39.99,
+    "descrizioneProdotto": "Arricchita con estratti di erbe, questa crema idratante notturna mira a nutrire, riparare e levigare l'aspetto delle linee sottili durante il riposo. Ingredienti chiave Il prezzemolo è un'erba ricca di antiossidanti e vitamine come la vitamina C che nutrono e proteggono la pelle dallo stress ambientale. L'olio di cocco è ricco di antiossidanti e acidi grassi che agiscono per idratare, ripristinare e proteggere la pelle.",
+    "categoriaProdotto": "Benessere",
+    "sottocategoriaProdotto": "Cura del corpo",
+    "venditoreProdotto": "NatureCare",
+    "numeroRecensioni": 50,
+    "valutazioneStelle": 5.0
+  },
+
+
+  {
+    "idProdotto": "044",
+    "imgUrl": "https://i.pinimg.com/originals/ae/20/9c/ae209c089bf8a3f49bc95727a5d554e4.jpg",
+    "nomeProdotto": "Profumo Kaffa",
+    "prezzo": 5.99,
+    "descrizioneProdotto": "Un'esperienza olfattiva unica che evoca la bellezza della natura italiana, con note di bergamotto, rosa e legno di sandalo che si fondono per creare un profumo sofisticato e duraturo.",
+    "categoriaProdotto": "Benessere",
+    "sottocategoriaProdotto": "Profumi",
+    "venditoreProdotto": "NatureCare",
+    "numeroRecensioni": 100,
+    "valutazioneStelle": 2.6
+  },
+
+  {
+    "idProdotto": "045",
+    "imgUrl": "https://i.pinimg.com/originals/ae/20/9c/ae209c089bf8a3f49bc95727a5d554e4.jpg",
+    "nomeProdotto": "Profumo YOU",
+    "prezzo": 45.99,
+    "descrizioneProdotto": "Il profumo YOU espande la fortunata linea di fragranze uomo. La piramide olfattiva legnosa-acquatica si apre con note di bergamotto e note marine. Nel cuore troviamo salvia sclarea, rosmarino e geranio Bourbon, patchouli e resina di olibano nel fondo.\nPunto di forza: è un classico capace di reiventarsi",
+    "categoriaProdotto": "Benessere",
+    "sottocategoriaProdotto": "Profumi",
+    "venditoreProdotto": "NatureCare",
+    "numeroRecensioni": 100,
+    "valutazioneStelle": 2.6
+  },
+
+  {
+    "idProdotto": "046",
+    "imgUrl": "https://th.bing.com/th/id/OIP.AFgAxUo0wyB8Mx8Ml7YgpgHaHa?rs=1&pid=ImgDetMain",
+    "nomeProdotto": "Profumo 1 Million",
+    "prezzo": 199.99,
+    "descrizioneProdotto": "1 Million è l'iconico profumo maschile importato di Paco Rabanne. Il più grande bestseller della profumeria maschile. Sii fiammeggiante! Apprezza le sfide della vita e mostra la tua genialità. Metti in mostra la tua unicità, vivi al limite e mostra la tua eccellenza.",
+    "categoriaProdotto": "Benessere",
+    "sottocategoriaProdotto":"Profumi",
+    "venditoreProdotto": "NatureCare",
+    "numeroRecensioni": 30,
+    "valutazioneStelle": 5.0
+  },
+
+
+
+
+
+
+
+
+  {
+    "idProdotto": "047",
+    "imgUrl": "https://www.ikea.com/it/it/images/products/ikea-365-set-di-pentole-6-pz-inox__1006151_pe825738_s5.jpg?f=xl",
+    "nomeProdotto": "Set di Pentole Acciaio Inox",
+    "prezzo": 299.99,
+    "descrizioneProdotto": "Set di pentole in acciaio inossidabile di alta qualità, composto da 10 pezzi. Ideale per cucinare qualsiasi piatto con facilità.",
+    "categoriaProdotto": "Cucina",
+    "sottocategoriaProdotto": "Set di Pentole",
+    "venditoreProdotto": "KitchenMaster",
+    "numeroRecensioni": 45,
+    "valutazioneStelle": 2.8
+  },
+  {
+    "idProdotto": "048",
+    "imgUrl": "https://www.ikea.com/it/it/images/products/hemlagad-set-di-pentole-6-pezzi-grigio-grigio-blu__1196006_pe902679_s5.jpg?f=s",
+    "nomeProdotto": "Set di Pentole Antiaderenti",
+    "prezzo": 199.99,
+    "descrizioneProdotto": "Set di pentole antiaderenti con rivestimento in ceramica. Perfetto per una cucina sana e senza grassi.",
+    "categoriaProdotto": "Cucina",
+    "sottocategoriaProdotto": "Set di Pentole",
+    "venditoreProdotto": "HealthyCook",
+    "numeroRecensioni": 30,
+    "valutazioneStelle": 1.0
+  },
+  {
+    "idProdotto": "049",
+    "imgUrl": "https://www.ikea.com/global/assets/range-categorisation/images/finmat-series-62068.jpeg",
+    "nomeProdotto": "Set di Pentole in Rame",
+    "prezzo": 349.99,
+    "descrizioneProdotto": "Elegante set di pentole in rame, ottimo per una cottura uniforme e di alta qualità.",
+    "categoriaProdotto": "Cucina",
+    "sottocategoriaProdotto": "Set di Pentole",
+    "venditoreProdotto": "PremiumCook",
+    "numeroRecensioni": 25,
+    "valutazioneStelle": 3.0
+  },
+  {
+    "idProdotto": "050",
+    "imgUrl": "https://cuistelo.com/img/p/5/2/52.jpg",
+    "nomeProdotto": "Set di Padelle Antiaderenti",
+    "prezzo": 89.99,
+    "descrizioneProdotto": "Set di padelle antiaderenti di diverse dimensioni, ideale per ogni tipo di cottura.",
+    "categoriaProdotto": "Cucina",
+    "sottocategoriaProdotto": "Set di Padelle",
+    "venditoreProdotto": "CookPro",
+    "numeroRecensioni": 40,
+    "valutazioneStelle": 2.0
+  },
+  {
+    "idProdotto": "051",
+    "imgUrl": "https://m.media-amazon.com/images/I/61OmxtLkZyL._AC_UF894,1000_QL80_.jpg",
+    "nomeProdotto": "Set di Padelle in Ghisa",
+    "prezzo": 129.99,
+    "descrizioneProdotto": "Set di padelle in ghisa resistenti e durevoli, perfette per cotture lente e saporite.",
+    "categoriaProdotto": "Cucina",
+    "sottocategoriaProdotto": "Set di Padelle",
+    "venditoreProdotto": "IronChef",
+    "numeroRecensioni": 35,
+    "valutazioneStelle": 3.7
+  },
+  {
+    "idProdotto": "052",
+    "imgUrl": "https://ae01.alicdn.com/kf/Hb8f815d9d91d4f64aac3d89b9f676834V.jpg_640x640Q90.jpg_.webp",
+    "nomeProdotto": "Set di Utensili da Cucina in Silicone",
+    "prezzo": 29.99,
+    "descrizioneProdotto": "Set completo di utensili in silicone resistenti al calore, perfetti per l'uso quotidiano.",
+    "categoriaProdotto": "Cucina",
+    "sottocategoriaProdotto": "Utensili",
+    "venditoreProdotto": "HomeChef",
+    "numeroRecensioni": 50,
+    "valutazioneStelle": 2.9
+  },
+  {
+    "idProdotto": "053",
+    "imgUrl": "https://ae01.alicdn.com/kf/S00146a4e7f784bab93bc7a17a1e08cb9S.jpg_640x640Q90.jpg_.webp",
+    "nomeProdotto": "Set di Utensili in Acciaio Inox",
+    "prezzo": 49.99,
+    "descrizioneProdotto": "Set di utensili in acciaio inossidabile, durevoli e di alta qualità, adatti a qualsiasi cucina.",
+    "categoriaProdotto": "Cucina",
+    "sottocategoriaProdotto": "Utensili",
+    "venditoreProdotto": "ProKitchen",
+    "numeroRecensioni": 38,
+    "valutazioneStelle": 3.8
+  },
+  {
+    "idProdotto": "058",
+    "imgUrl": "https://twicpics.moulinex.it/https://dam.groupeseb.com/m/4f0a975c4b894af8/Digital-mlx_click_cook_hf506111_8010001128_free-content_3867x2175_images_2500x1875-png.png?timestamp=20220209181226&twic=v1/resize=744",
+    "nomeProdotto": "Robot da Cucina Multifunzione",
+    "prezzo": 199.99,
+    "descrizioneProdotto": "Robot da cucina multifunzione, ideale per tritare, mescolare, impastare e molto altro.",
+    "categoriaProdotto": "Cucina",
+    "sottocategoriaProdotto": "Elettrodomestici",
+    "venditoreProdotto": "KitchenTech",
+    "numeroRecensioni": 60,
+    "valutazioneStelle": 1.8
+  },
+  {
+    "idProdotto": "059",
+    "imgUrl": "https://static.sky.it/editorialimages/8e5df20592fb5e05fb70a578e8751f153f6a286c/skytg24/it/tecnologia/now/2023/11/17/haier-scende-campo-7-nuovi-piccoli-elettrodomestici/Haier_KSDA_FRULLATORE_IMMERSIONE.jpg?im=Resize,width=670",
+    "nomeProdotto": "Frullatore ad Alta Velocità",
+    "prezzo": 149.99,
+    "descrizioneProdotto": "Frullatore ad alta velocità, perfetto per smoothie, zuppe e salse.",
+    "categoriaProdotto": "Cucina",
+    "sottocategoriaProdotto": "Elettrodomestici",
+    "venditoreProdotto": "BlendMaster",
+    "numeroRecensioni": 55,
+    "valutazioneStelle": 2.7
+  },
+  {
+    "idProdotto": "060",
+    "imgUrl": "https://www.ikea.com/it/it/images/products/ikea-365-caffettiera-teiera-pressofiltro-vetro-trasparente-inox__1148736_pe883808_s5.jpg?f=s",
+    "nomeProdotto": "Macchina per il Caffè Espresso",
+    "prezzo": 249.99,
+    "descrizioneProdotto": "Macchina per il caffè espresso di qualità professionale, per un caffè perfetto ogni volta.",
+    "categoriaProdotto": "Cucina",
+    "sottocategoriaProdotto": "Elettrodomestici",
+    "venditoreProdotto": "CoffeeExpert",
+    "numeroRecensioni": 70,
+    "valutazioneStelle": 3.9
+  },
+  {
+    "idProdotto": "060",
+    "imgUrl": "https://www.primaedicola.it/media/catalog/product/cache/e4ea495d3873957e22a087fb2583c78e/m/a/marchesi_risultato.jpg",
+    "nomeProdotto": "Ricettario di Cucina Italiana",
+    "prezzo": 19.99,
+    "descrizioneProdotto": "Un ricettario completo con le migliori ricette della cucina italiana, dai primi ai dolci.",
+    "categoriaProdotto": "Cucina",
+    "sottocategoriaProdotto": "Ricettari",
+    "venditoreProdotto": "GourmetBooks",
+    "numeroRecensioni": 80,
+    "valutazioneStelle": 2.8
+  },
+  {
+    "idProdotto": "061",
+    "imgUrl": "https://m.media-amazon.com/images/I/61RiaZaU8pL._AC_UF1000,1000_QL80_.jpg",
+    "nomeProdotto": "Ricettario di Pasticceria",
+    "prezzo": 64.99,
+    "descrizioneProdotto": "Un ricettario dedicato alla pasticceria, con ricette dettagliate per dolci, torte e biscotti.",
+    "categoriaProdotto": "Cucina",
+    "sottocategoriaProdotto": "Ricettari",
+    "venditoreProdotto": "SweetCookbooks",
+    "numeroRecensioni": 65,
+    "valutazioneStelle": 3.7
+  },
+
+
+
+
+
+
+
+
+  {
+    "idProdotto": "048",
+    "imgUrl": "https://cdn2.lacertosus.com/6477-thickbox_default/selektor-manubri-regolabili-2-20kg-coppia.webp",
+    "nomeProdotto": "Set di manubri regolabili",
+    "prezzo": 39.99,
+    "descrizioneProdotto": "Set di manubri regolabili fino a 20 kg",
+    "categoriaProdotto": "Sport",
+    "sottocategoriaProdotto": "Fitness",
+    "venditoreProdotto": "FitLife",
+    "numeroRecensioni": 15,
+    "valutazioneStelle": 1.9
+  },
+
+  {
+    "idProdotto": "049",
+    "imgUrl": "https://www.reyoga.it/9061-large_default/cork-feel-4-mm-tappetino-yoga-in-sughero.jpg",
+    "nomeProdotto": "Tappetino da Yoga antiscivolo",
+    "prezzo": 24.99,
+    "descrizioneProdotto": "Tappetino da yoga antiscivolo di alta qualità",
+    "categoriaProdotto": "Sport",
+    "sottocategoriaProdotto": "Fitness",
+    "venditoreProdotto": "ZenGear",
+    "numeroRecensioni": 30,
+    "valutazioneStelle": 3.9
+  },
+
+  {
+    "idProdotto": "050",
+    "imgUrl": "https://shop.velitessport.com/cdn/shop/products/WeightsBallastsPackandEarth2.0VelitesJumpRope02.jpg?v=1651489247",
+    "nomeProdotto": "Corda professionale",
+    "prezzo": 12.99,
+    "descrizioneProdotto": "Pack di corde per saltare per l'allenamento funzionale, cardio, forza o double-under. Earth 2.0 con pack pesi.",
+    "categoriaProdotto": "Sport",
+    "sottocategoriaProdotto": "Fitness",
+    "venditoreProdotto": "ProFitness",
+    "numeroRecensioni": 22,
+    "valutazioneStelle": 1.6
+  },
+
+  {
+    "idProdotto": "051",
+    "imgUrl": "https://d2rqvrnppmk7he.cloudfront.net/article-imagepool/w500/2d/ce/900071.jpg?20230623095530",
+    "nomeProdotto": "Tenda Campeggio",
+    "prezzo": 89.99,
+    "descrizioneProdotto": "Il modello Dakota Z5 Deluxe è il modello comfort per gli amanti delle tende più esigenti. Con 2 cabine letto per 2 persone ciascuna e un ampio soggiorno c'è molto spazio per tutta la famiglia. Le ampie finestre con protezione solare e l'ingegnoso impianto di condizionamento dell'aria in combinazione con dettagli ingegnosi offrono il massimo comfort possibile. Grazie alla lavorazione pregiata, ai materiali pregiati, ai pali colorati e al design esterno attraente, questa tenda vi piacerà a lungo.",
+    "categoriaProdotto": "Sport",
+    "sottocategoriaProdotto": "Campeggio",
+    "venditoreProdotto": "OutdoorAdventure",
+    "numeroRecensioni": 18,
+    "valutazioneStelle": 3.3
+  },
+
+  {
+    "idProdotto": "052",
+    "imgUrl": "https://contents.mediadecathlon.com/p2191974/k$b8fbdf08ad14c0ab2c8b8ddd740a56a6/sq/sacco-a-pelo-trekking-bambino-mh500-0c-ovatta-rosso.jpg?format=auto&f=800x0",
+    "nomeProdotto": "Sacco a pelo in piuma d'oca",
+    "prezzo": 59.99,
+    "descrizioneProdotto": "I nostri ideatori hanno sviluppato questo sacco a pelo per dormire comodamente in campeggio ad una temperatura esterna intorno ai 10°C.\n\n10°C. La nostra motivazione? Offrirti un sacco a pelo dotato di zip integrale per una comoda apertura. Trasformabile in coperta. Garanzia 5 anni.",
+    "categoriaProdotto": "Sport",
+    "sottocategoriaProdotto": "Campeggio",
+    "venditoreProdotto": "CampGear",
+    "numeroRecensioni": 40,
+    "valutazioneStelle": 1.9
+  },
+
+  {
+    "idProdotto": "053",
+    "imgUrl": "https://contents.mediadecathlon.com/p1584716/k$f0bd6a270dae8bdb0204d18af2da2755/sq/a3ca8dbf-d305-4bd5-abba-acab502ed1d0.jpg?format=auto&f=800x0",
+    "nomeProdotto": "Zaino trekking",
+    "prezzo": 49.99,
+    "descrizioneProdotto": "I nostri progettisti hanno ideato questo zaino NH 100 Arpenaz 30 litri per accompagnare le tue escursioni occasionali in pianura, foresta o costa.\n\nCerchi uno zaino per fuggire nella natura? Il nostro modello NH100 Arpenaz 30 L, confortevole e accessoriato, accompagna le tue escursioni con poco dislivello.",
+    "categoriaProdotto": "Sport",
+    "sottocategoriaProdotto": "Campeggio",
+    "venditoreProdotto": "TrailBlaze",
+    "numeroRecensioni": 27,
+    "valutazioneStelle": 3.4
+  },
+
+  {
+    "idProdotto": "054",
+    "imgUrl": "https://df-sportspecialist.it/cdn/shop/products/pallone-orbita-serie-a-replica-allenamento-23.jpg?v=1698749686",
+    "nomeProdotto": "Pallone Puma",
+    "prezzo": 19.99,
+    "descrizioneProdotto": "Pallone da allenamento replica dello stesso pallone utilizzato in Serie A questa stagione, il pallone da calcio Orbita presenta una struttura robusta e durevole, progettata specificamente per massimizzare le tue prestazioni mentre ti prepari per la partita.",
+    "categoriaProdotto": "Sport",
+    "sottocategoriaProdotto": "Calcio",
+    "venditoreProdotto": "SportsGear",
+    "numeroRecensioni": 25,
+    "valutazioneStelle": 4.0
+  },
+
+  {
+    "idProdotto": "055",
+    "imgUrl": "https://www.officinadellosport.com/media/prodotti/varianti/N0001164/TjAwMDExNjQwNjIwNw==_1_1628843015.jpg",
+    "nomeProdotto": "Pallone Basket",
+    "prezzo": 29.99,
+    "descrizioneProdotto": "Questo pallone da basket è realizzato in 86% gomma e 14% finta pelle. Dispone di canali extra profondi per un migliore controllo e allineamento della mano.",
+    "categoriaProdotto": "Sport",
+    "sottocategoriaProdotto": "Basket",
+    "venditoreProdotto": "FanGear",
+    "numeroRecensioni": 55,
+    "valutazioneStelle": 4.7
+  },
+
+  {
+    "idProdotto": "056",
+    "imgUrl": "https://www.giordanoshop.com/cdn/shop/products/A91-072-1_800x.jpg?v=1680797810",
+    "nomeProdotto": "Panca multifunzione",
+    "prezzo": 129.99,
+    "descrizioneProdotto": "Panca multifunzione regolabile per esercizi completi",
+    "categoriaProdotto": "Sport",
+    "sottocategoriaProdotto": "Palestra",
+    "venditoreProdotto": "GymPro",
+    "numeroRecensioni": 25,
+    "valutazioneStelle": 4.6
+  },
+  {
+    "idProdotto": "057",
+    "imgUrl": "https://it.homefitnesscode.com/cdn/shop/products/1_5000x.jpg?v=1703236395",
+    "nomeProdotto": "Cyclette Professionale ",
+    "prezzo": 169.99,
+    "descrizioneProdotto": "Cyclette robusta e confortevole per allenamenti intensi.",
+    "categoriaProdotto": "Sport",
+    "sottocategoriaProdotto": "Palestra",
+    "venditoreProdotto": "GymPro",
+    "numeroRecensioni": 15,
+    "valutazioneStelle": 2.6
+  }
+]

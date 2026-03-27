@@ -1,0 +1,288 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Fragments.SezioneProfilo.SezioniOrdini.DettagliOrdini">
+
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- Pulsante indietro -->
+
+            <com.google.android.material.floatingactionbutton.FloatingActionButton
+                android:id="@+id/btn_back_ordini"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="12dp"
+                android:layout_marginTop="24dp"
+                android:clickable="true"
+                android:src="@drawable/baseline_arrow_back_ios_new_24"
+                app:backgroundTint="@color/white"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <TextView
+                android:id="@+id/tv_dettagliOrdine_nomeProdotto"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_marginTop="16dp"
+                android:text="Nome del prodotto Ordinato"
+                android:fontFamily="@font/montserrat"
+                android:layout_marginBottom="16dp"
+                android:textSize="24sp"
+                android:textStyle="bold" />
+
+            <androidx.cardview.widget.CardView
+                android:id="@+id/cardViewOrdine"
+                android:layout_width="380dp"
+                android:layout_height="200dp"
+                android:layout_gravity="center"
+                app:cardCornerRadius="20dp"
+                app:cardElevation="8dp">
+
+                <ImageView
+                    android:id="@+id/img_dettagliOrdine"
+                    android:layout_width="380dp"
+                    android:layout_height="200dp"
+                    android:layout_gravity="center"
+                    android:src="@drawable/icon_iphone_preferito" />
+            </androidx.cardview.widget.CardView>
+
+
+            <TextView
+                android:id="@+id/tvTitoloNumeroOrdine"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Numero ordine: "
+                android:fontFamily="@font/montserrat"
+                android:textColor="@color/levander"
+                android:textStyle="bold"
+                android:layout_marginStart="16dp"
+                android:layout_marginTop="30dp"
+                android:textSize="18sp"/>
+
+            <TextView
+                android:id="@+id/tv_dettagliOrdine_idOrdine"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="000000"
+                android:layout_marginStart="16dp"
+                android:textSize="16sp" />
+
+            <TextView
+                android:id="@+id/tvTitoloQuantitaOrdine"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Quantità oggetto: "
+                android:fontFamily="@font/montserrat"
+                android:textColor="@color/levander"
+                android:textStyle="bold"
+                android:layout_marginStart="16dp"
+                android:layout_marginTop="30dp"
+                android:textSize="18sp"/>
+
+            <TextView
+                android:id="@+id/tv_dettagliOrdine_quantitaOggetti"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="5"
+                android:layout_marginStart="16dp"
+                android:textSize="16sp"/>
+
+            <TextView
+                android:id="@+id/tvTitoloPrezzoOrdine"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Totale ordine per prodotto: "
+                android:fontFamily="@font/montserrat"
+                android:textColor="@color/levander"
+                android:textStyle="bold"
+                android:layout_marginStart="16dp"
+                android:layout_marginTop="30dp"
+                android:textSize="18sp"/>
+
+            <TextView
+                android:id="@+id/tv_dettagliOrdine_prezzoTotProdotto"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="15,99$"
+                android:layout_marginStart="16dp"
+                android:textSize="16sp"/>
+
+            <TextView
+                android:id="@+id/tvTitoloIndirizzoOrdine"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Indirizzo di spedizione: "
+                android:fontFamily="@font/montserrat"
+                android:textColor="@color/levander"
+                android:textStyle="bold"
+                android:layout_marginStart="16dp"
+                android:layout_marginTop="30dp"
+                android:textSize="18sp"/>
+
+            <TextView
+                android:id="@+id/tv_dettagliOrdine_indirizzoOrdine"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Via Mango Ice N89"
+                android:layout_marginStart="16dp"
+                android:textSize="16sp"/>
+
+            <TextView
+                android:id="@+id/tvTitoloDataAcquisto"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Data Acquisto: "
+                android:fontFamily="@font/montserrat"
+                android:textColor="@color/levander"
+                android:textStyle="bold"
+                android:layout_marginStart="16dp"
+                android:layout_marginTop="30dp"
+                android:textSize="18sp"/>
+
+            <TextView
+                android:id="@+id/tv_dettagliOrdine_dataAcquisto"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="26/12/24"
+                android:layout_marginStart="16dp"
+                android:textSize="16sp"/>
+
+            <TextView
+                android:id="@+id/tvTitoloVenditoreProdotto"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Venditore Prodotto:"
+                android:fontFamily="@font/montserrat"
+                android:textColor="@color/levander"
+                android:textStyle="bold"
+                android:layout_marginStart="16dp"
+                android:layout_marginTop="30dp"
+                android:textSize="18sp"/>
+
+            <TextView
+                android:id="@+id/tv_dettagliOrdine_venditoreProdotto"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Apple"
+                android:layout_marginStart="16dp"
+                android:textSize="16sp"/>
+
+            <TextView
+                android:id="@+id/tvTitoloCorriereOrdine"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Corriere Ordine: "
+                android:fontFamily="@font/montserrat"
+                android:textColor="@color/levander"
+                android:textStyle="bold"
+                android:layout_marginStart="16dp"
+                android:layout_marginTop="30dp"
+                android:textSize="18sp"/>
+
+            <TextView
+                android:id="@+id/tv_dettagliOrdine_corriereOrdine"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Bartolini"
+                android:layout_marginStart="16dp"
+                android:textSize="16sp"/>
+
+            <TextView
+                android:id="@+id/tvTitoloDataConsegna"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Data prevista per la consegna: "
+                android:fontFamily="@font/montserrat"
+                android:textColor="@color/levander"
+                android:textStyle="bold"
+                android:layout_marginStart="16dp"
+                android:layout_marginTop="30dp"
+                android:textSize="18sp"/>
+
+            <TextView
+                android:id="@+id/tv_dettagliOrdine_dataConsegna"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="29/12/24"
+                android:layout_marginStart="16dp"
+                android:textSize="16sp"/>
+
+            <TextView
+                android:id="@+id/tvTitoloStatusSpedizione"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Status Spedizione:"
+                android:fontFamily="@font/montserrat"
+                android:textColor="@color/levander"
+                android:textStyle="bold"
+                android:layout_marginStart="16dp"
+                android:layout_marginTop="30dp"
+                android:textSize="18sp"/>
+
+            <TextView
+                android:id="@+id/tv_dettagliOrdine_statusSpedizione"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Ordinato"
+                android:layout_marginStart="16dp"
+                android:textSize="16sp"/>
+
+
+            <!-- CompatButton (per includere img nel bottone) per cancellare L'ordine -->
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btn_ritira_ordine"
+                android:textColor="@color/white"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:text="Ritira Ordine"
+                android:textSize="14sp"
+                android:textAlignment="viewStart"
+                android:layout_marginStart="32dp"
+                android:layout_marginEnd="32dp"
+                android:layout_marginTop="20dp"
+                android:textStyle="bold"
+                android:backgroundTint="@color/app_theme"
+                android:layout_marginBottom="10dp"
+                android:drawableStart="@drawable/icon_qr_code"
+                android:drawablePadding="20dp"
+                android:paddingHorizontal="20dp"
+                android:fontFamily="@font/montserrat"
+                app:layout_constraintTop_toBottomOf="@+id/buttonMioProfilo"/>
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btn_annulla_ordine"
+                android:textColor="@color/white"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:text="Annulla ordine"
+                android:textAlignment="viewStart"
+                android:layout_marginStart="32dp"
+                android:layout_marginEnd="32dp"
+                android:layout_marginTop="20dp"
+                android:textStyle="bold"
+                android:textSize="14sp"
+                android:backgroundTint="@color/red"
+                android:layout_marginBottom="10dp"
+                android:drawableStart="@drawable/icon_annulla_ordine"
+                android:drawablePadding="20dp"
+                android:paddingHorizontal="20dp"
+                android:fontFamily="@font/montserrat"/>
+        </LinearLayout>
+    </ScrollView>
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">E-Commerce</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+
+    <string name="favItemsDescriptor">Aggiungi qui i tuoi oggetti preferiti.</string>
+    <!-- il valore numerico del prezzo totale verrà visualizzato con due cifre decimali. -->
+    <string name="formato_prezzo"> €%1$.2f</string>
+    <string name="title_activity_geo_localizzazione">GeoLocalizzazione</string>
+    <string name="info_psw_recupero">Per reimpostare la tua password, segui questi semplici passaggi:\n\n1) Inserisci l\'indirizzo email e username associati al tuo account nel campi di testo forniti.\n\n2) Fai clic sul pulsante Genera Password di Recupero.\n\n3) Accedi con la nuova Psw.\n\n4) Modifica la tua Psw all\'interno delle impostazioni del Profilo.</string>
+    <string name="homePageWelcome">Di seguito trovi\nle categorie disponibili</string>
+</resources>

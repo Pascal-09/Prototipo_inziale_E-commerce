@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Fragments.SezioneProfilo.ProfiloFragment">
+
+    <!-- View per lo sfondo della pagina -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="200dp"
+        android:background="@drawable/bg_view"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <!-- Titolo "Gestione Profilo" -->
+    <TextView
+        android:id="@+id/tvGestioneProfilo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="12dp"
+        android:fontFamily="@font/montserrat"
+        android:text="Profilo"
+        android:textColor="@color/white"
+        android:textSize="28sp"
+        android:gravity="center"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- Descrizione del fragment Gestione Profilo -->
+    <TextView
+        android:id="@+id/profiloDesc"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/montserrat"
+        android:text="Di seguito trovi le funzioni a cui hai accesso"
+        android:textColor="@color/white"
+        android:textSize="18sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvGestioneProfilo"
+        app:layout_constraintBottom_toTopOf="@id/profilo_lineaGuidaOrizzontale"/>
+
+    <!-- Icona Gestione Profilo -->
+    <ImageView
+        android:id="@+id/imgProfilo"
+        android:layout_width="70dp"
+        android:layout_height="70dp"
+        android:layout_margin="12dp"
+        android:src="@drawable/icon_fragment_profilo"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- Linea guida orizzontale -->
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/profilo_lineaGuidaOrizzontale"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        app:layout_constraintGuide_percent=".23" />
+
+
+    <!-- CardView contenente le funzioni per la gestione del profilo-->
+    <com.google.android.material.card.MaterialCardView
+        style="@style/custom_card_view_style"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/profilo_lineaGuidaOrizzontale">
+
+        <!-- ScrollView per i bottoni -->
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:fillViewport="true">
+
+            <!-- ConstraintLayout interno alla CardView -->
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <!-- CompatButton (per includere img nel bottone) per accesso informazioni di visualizzazone profilo -->
+                <androidx.appcompat.widget.AppCompatButton
+                    android:textColor="@color/white"
+                    android:id="@+id/buttonMioProfilo"
+                    android:layout_width="match_parent"
+                    android:layout_height="60dp"
+                    android:text="Il Mio Profilo"
+                    android:textSize="14sp"
+                    android:textAlignment="viewStart"
+                    android:layout_marginHorizontal="32dp"
+                    android:layout_marginVertical="20dp"
+                    android:textStyle="bold"
+                    android:backgroundTint="@color/app_theme"
+                    android:drawableStart="@drawable/icon_bottone_mio_profilo"
+                    android:drawablePadding="20dp"
+                    android:paddingStart="20dp"
+                    android:fontFamily="@font/montserrat"
+                    app:layout_constraintBottom_toTopOf="@id/buttonMieiOrdini"/>
+
+                <!-- CompatButton (per includere img nel bottone) per visualizzare i propri ordini -->
+                <androidx.appcompat.widget.AppCompatButton
+                    android:id="@+id/buttonMieiOrdini"
+                    android:textColor="@color/white"
+                    android:layout_width="match_parent"
+                    android:layout_height="60dp"
+                    android:text="I Miei Ordini"
+                    android:textSize="14sp"
+                    android:textAlignment="viewStart"
+                    android:layout_marginHorizontal="32dp"
+                    android:layout_marginVertical="20dp"
+                    android:textStyle="bold"
+                    android:backgroundTint="@color/app_theme"
+                    android:drawableStart="@drawable/icon_bottone_i_miei_ordini"
+                    android:drawablePadding="20dp"
+                    android:paddingStart="20dp"
+                    android:fontFamily="@font/montserrat"
+                    app:layout_constraintTop_toBottomOf="@+id/buttonMioProfilo"/>
+
+                <!-- CompatButton (per includere img nel bottone) per effettuare segnalazioni  -->
+                <androidx.appcompat.widget.AppCompatButton
+                    android:id="@+id/buttonSegnalazioni"
+                    android:textColor="@color/white"
+                    android:layout_width="match_parent"
+                    android:layout_height="60dp"
+                    android:text="Segnalazioni"
+                    android:textAlignment="viewStart"
+                    android:layout_marginHorizontal="32dp"
+                    android:layout_marginVertical="20dp"
+                    android:textStyle="bold"
+                    android:textSize="14sp"
+                    android:backgroundTint="@color/app_theme"
+                    android:drawableStart="@drawable/icon_bottone_segnalazioni"
+                    android:drawablePadding="20dp"
+                    android:paddingStart="20dp"
+                    android:fontFamily="@font/montserrat"
+                    app:layout_constraintTop_toBottomOf="@+id/buttonMieiOrdini" />
+
+
+                <!-- CompatButton (per includere img nel bottone) per effettuare il Logout -->
+                <androidx.appcompat.widget.AppCompatButton
+                    android:id="@+id/buttonLogout"
+                    android:textColor="@color/white"
+                    android:layout_width="match_parent"
+                    android:layout_height="60dp"
+                    android:text="Logout"
+                    android:textAlignment="viewStart"
+                    android:layout_marginHorizontal="32dp"
+                    android:layout_marginVertical="20dp"
+                    android:textStyle="bold"
+                    android:textSize="14sp"
+                    android:backgroundTint="@color/app_theme"
+                    android:drawableStart="@drawable/icon_bottone_logout"
+                    android:drawablePadding="20dp"
+                    android:paddingStart="20dp"
+                    android:fontFamily="@font/montserrat"
+                    app:layout_constraintTop_toBottomOf="@+id/buttonSegnalazioni"/>
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+        </ScrollView>
+
+    </com.google.android.material.card.MaterialCardView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
